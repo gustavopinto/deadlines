@@ -1,0 +1,1653 @@
+{
+ "updated": "2026-12-14",
+ "events": [
+  {
+   "acronym": "ICSE",
+   "year": 2027,
+   "group": "intl",
+   "csindex": true,
+   "name": "49th IEEE/ACM International Conference on Software Engineering",
+   "url": "https://conf.researchr.org/home/icse-2027",
+   "deadline": "2026-06-30",
+   "abstract": "2026-06-23",
+   "notification": "2026-10-20",
+   "start": "2027-04-25",
+   "end": "2027-05-01",
+   "location": "Dublin, Irlanda",
+   "source": "https://conf.researchr.org/track/icse-2027/icse-2027-research-track",
+   "tracks": [
+    {
+     "track": "Industry (SEIP)",
+     "deadline": "2026-10-23",
+     "url": "https://conf.researchr.org/track/icse-2027/icse-2027-seip",
+     "submission_url": "https://icse2027-seip.hotcrp.com/"
+    },
+    {
+     "track": "NIER",
+     "deadline": "2026-10-23",
+     "url": "https://conf.researchr.org/track/icse-2027/icse-2027-new-ideas-and-emerging-results--nier-",
+     "submission_url": "https://icse2027-nier.hotcrp.com/"
+    },
+    {
+     "track": "SEET",
+     "deadline": "2026-10-23",
+     "url": "https://conf.researchr.org/track/icse-2027/icse-2027-software-engineering-education-and-training--seet-",
+     "submission_url": "https://icse2027-seet.hotcrp.com/"
+    },
+    {
+     "track": "SE in Society (SEIS)",
+     "deadline": "2026-10-23",
+     "url": "https://conf.researchr.org/track/icse-2027/icse-2027-seis",
+     "submission_url": "https://icse2027-seis.hotcrp.com/"
+    },
+    {
+     "track": "Demonstrations",
+     "deadline": "2026-10-23",
+     "url": "https://conf.researchr.org/track/icse-2027/icse-2027-demonstrations",
+     "submission_url": "https://icse27demos.hotcrp.com/"
+    },
+    {
+     "track": "Journal-First",
+     "deadline": "2026-10-30",
+     "url": "https://conf.researchr.org/track/icse-2027/icse-2027-journal-first-papers",
+     "submission_url": "https://icse2027-jf.hotcrp.com/"
+    },
+    {
+     "track": "Doctoral Symposium",
+     "deadline": "2026-11-14",
+     "url": "https://conf.researchr.org/track/icse-2027/icse-2027-doctoral-symposium",
+     "submission_url": "https://icse2027-ds.hotcrp.com/"
+    },
+    {
+     "track": "ACM Student Research Competition",
+     "deadline": "2026-11-13",
+     "url": "https://conf.researchr.org/track/icse-2027/icse-2027-src",
+     "submission_url": "https://icse2027-src.hotcrp.com/"
+    },
+    {
+     "track": "Industry Challenge",
+     "deadline": "2026-11-13",
+     "url": "https://conf.researchr.org/track/icse-2027/icse-2027-industry-challenge",
+     "submission_url": "https://icse2027-industry-challenge.hotcrp.com/"
+    },
+    {
+     "track": "SE in the Global South (SEiGS)",
+     "deadline": "2027-01-05",
+     "url": "https://conf.researchr.org/track/icse-2027/seigs-2027",
+     "submission_url": "https://seigs27.hotcrp.com/"
+    },
+    {
+     "track": "Artifact Evaluation",
+     "deadline": "2027-01-29",
+     "url": "https://conf.researchr.org/track/icse-2027/icse-2027-artifact-evaluation",
+     "submission_url": "https://icse2027-artifact.hotcrp.com/"
+    }
+   ],
+   "submission_url": "https://icse2027.hotcrp.com/",
+   "area": "SE"
+  },
+  {
+   "acronym": "ICSE",
+   "year": 2028,
+   "group": "intl",
+   "csindex": true,
+   "name": "50th International Conference on Software Engineering",
+   "url": "https://conf.researchr.org/home/icse-2028",
+   "deadline": "2027-06-30",
+   "abstract": "2027-06-23",
+   "notification": "2027-10-22",
+   "start": "2028-04-29",
+   "end": "2028-05-07",
+   "location": "Waikoloa, Havaí, EUA",
+   "source": "https://conf.researchr.org/track/icse-2028/icse-2028-papers",
+   "area": "SE"
+  },
+  {
+   "acronym": "FSE",
+   "year": 2027,
+   "group": "intl",
+   "csindex": true,
+   "name": "35th ACM International Conference on the Foundations of Software Engineering",
+   "url": "https://conf.researchr.org/home/fse-2027",
+   "deadline": "2026-10-03",
+   "notification": "2027-01-22",
+   "start": "2027-07-12",
+   "end": "2027-07-16",
+   "location": "Shenzhen, China",
+   "source": "https://conf.researchr.org/track/fse-2027/fse-2027-papers",
+   "tracks": [
+    {
+     "track": "Industry",
+     "deadline": "2027-01-23",
+     "url": "https://conf.researchr.org/track/fse-2027/fse-2027-industry-papers",
+     "submission_url": "https://fse2027-industry.hotcrp.com"
+    },
+    {
+     "track": "Demonstrations",
+     "deadline": "2027-01-26",
+     "url": "https://conf.researchr.org/track/fse-2027/fse-2027-demonstrations",
+     "submission_url": "https://fse2027-demo.hotcrp.com"
+    },
+    {
+     "track": "SE Education",
+     "deadline": "2027-01-29",
+     "url": "https://conf.researchr.org/track/fse-2027/fse-2027-software-engineering-education",
+     "submission_url": "https://fse2027-seet.hotcrp.com/"
+    },
+    {
+     "track": "Doctoral Symposium",
+     "deadline": "2027-02-11",
+     "url": "https://conf.researchr.org/track/fse-2027/fse-2027-doctoral-symposium",
+     "submission_url": "https://fse27-ds.hotcrp.com/"
+    },
+    {
+     "track": "Ideas, Visions and Reflections (IVR)",
+     "deadline": "2027-02-12",
+     "url": "https://conf.researchr.org/track/fse-2027/fse-2027-ideas-visions-and-reflections",
+     "submission_url": "https://fse2027-ivr.hotcrp.com/"
+    },
+    {
+     "track": "Journal-First",
+     "deadline": "2027-02-25",
+     "url": "https://conf.researchr.org/track/fse-2027/fse-2027-journal-first",
+     "submission_url": "https://fse27-jf.hotcrp.com/"
+    },
+    {
+     "track": "Posters",
+     "deadline": "2027-02-26",
+     "url": "https://conf.researchr.org/track/fse-2027/fse-2027-posters",
+     "submission_url": "https://fse2027-posters.hotcrp.com/"
+    }
+   ],
+   "submission_url": "https://fse2027.hotcrp.com/",
+   "area": "SE"
+  },
+  {
+   "acronym": "ASE",
+   "year": 2027,
+   "group": "intl",
+   "csindex": true,
+   "name": "42nd IEEE/ACM International Conference on Automated Software Engineering",
+   "url": "https://conf.researchr.org/home/ase-2027",
+   "deadline": "2027-03-10",
+   "abstract": "2027-03-04",
+   "notification": "2027-06-10",
+   "start": "2027-10-24",
+   "end": "2027-10-28",
+   "location": "El Paso, EUA",
+   "source": "https://conf.researchr.org/home/ase-2027",
+   "submission_url": "https://ase2027.hotcrp.com/",
+   "area": "SE"
+  },
+  {
+   "acronym": "ISSTA",
+   "year": 2027,
+   "group": "intl",
+   "csindex": true,
+   "name": "36th ACM SIGSOFT International Symposium on Software Testing and Analysis",
+   "url": "https://conf.researchr.org/home/issta-2027",
+   "deadline": "2027-01-11",
+   "abstract": "2027-01-08",
+   "notification": "2027-04-20",
+   "start": "2027-09-07",
+   "end": "2027-09-10",
+   "location": "Singapura",
+   "source": "https://conf.researchr.org/home/issta-2027",
+   "submission_url": "https://issta2027.hotcrp.com/",
+   "area": "SE"
+  },
+  {
+   "acronym": "MSR",
+   "year": 2027,
+   "group": "intl",
+   "csindex": true,
+   "name": "24th International Conference on Mining Software Repositories",
+   "url": "https://conf.researchr.org/home/msr-2027",
+   "deadline": "2026-10-23",
+   "abstract": "2026-10-20",
+   "notification": "2027-01-08",
+   "start": "2027-04-26",
+   "end": "2027-04-27",
+   "location": "Dublin, Irlanda",
+   "source": "https://conf.researchr.org/track/msr-2027/msr-2027-technical-papers",
+   "tracks": [
+    {
+     "track": "Data and Tool Showcase",
+     "deadline": "2026-11-10",
+     "abstract": "2026-11-05",
+     "url": "https://conf.researchr.org/track/icse-2027/msr-2027-data-and-tool-showcase-track",
+     "submission_url": "https://msr2027-data-tool.hotcrp.com/"
+    },
+    {
+     "track": "Registered Reports",
+     "deadline": "2026-11-20",
+     "abstract": "2026-11-13",
+     "url": "https://conf.researchr.org/track/icse-2027/msr-2027-registered-reports",
+     "submission_url": "https://msr2027-registered-reports.hotcrp.com"
+    },
+    {
+     "track": "Industry",
+     "deadline": "2026-12-18",
+     "url": "https://conf.researchr.org/track/icse-2027/msr-2027-industry-track",
+     "submission_url": "https://msr2027-industry.hotcrp.com/"
+    },
+    {
+     "track": "Mining Challenge",
+     "deadline": "2026-12-23",
+     "abstract": "2026-12-18",
+     "url": "https://conf.researchr.org/track/icse-2027/msr-2027-mining-challenge",
+     "submission_url": "https://msr2027-challenge.hotcrp.com/"
+    }
+   ],
+   "submission_url": "https://msr2027.hotcrp.com/",
+   "area": "SE"
+  },
+  {
+   "acronym": "ICSME",
+   "year": 2027,
+   "group": "intl",
+   "csindex": true,
+   "name": "43rd IEEE International Conference on Software Maintenance and Evolution",
+   "url": "https://conf.researchr.org/home/icsme-2027",
+   "deadline": "2027-02-26",
+   "abstract": "2027-02-19",
+   "notification": "2027-05-25",
+   "start": "2027-09-07",
+   "end": "2027-09-11",
+   "location": "Toronto, Canadá",
+   "source": "https://conf.researchr.org/home/icsme-2027",
+   "tracks": [
+    {
+     "track": "Registered Reports",
+     "deadline": "2027-04-28",
+     "url": "https://conf.researchr.org/track/icsme-2027/icsme-2027-registered-reports",
+     "submission_url": "https://easychair.org/my/conference?conf=icsme2027rr"
+    },
+    {
+     "track": "Posters",
+     "deadline": "2027-05-31",
+     "url": "https://conf.researchr.org/track/icsme-2027/icsme-2027-posters"
+    },
+    {
+     "track": "Industry",
+     "deadline": null,
+     "url": "https://conf.researchr.org/track/icsme-2027/icsme-2027-industry-track"
+    },
+    {
+     "track": "NIER",
+     "deadline": null,
+     "url": "https://conf.researchr.org/track/icsme-2027/icsme-2027-nier",
+     "submission_url": "https://easychair.org/my/conference?conf=icsme2027"
+    },
+    {
+     "track": "Tool Demonstrations",
+     "deadline": null,
+     "url": "https://conf.researchr.org/track/icsme-2027/icsme-2027-tool-demonstration",
+     "submission_url": "https://easychair.org/conferences/?conf=icsme2027"
+    },
+    {
+     "track": "Doctoral Symposium",
+     "deadline": null,
+     "url": "https://conf.researchr.org/track/icsme-2027/icsme-2027-doctoral-symposium",
+     "submission_url": "https://easychair.org/conferences/?conf=icsme2027"
+    },
+    {
+     "track": "Journal-First",
+     "deadline": null,
+     "url": "https://conf.researchr.org/track/icsme-2027/icsme-2027-journal-first",
+     "submission_url": "https://easychair.org/my/conference?conf=icsme2027"
+    }
+   ],
+   "area": "SE"
+  },
+  {
+   "acronym": "ICSA",
+   "year": 2027,
+   "group": "intl",
+   "csindex": true,
+   "name": "24th IEEE International Conference on Software Architecture",
+   "url": "https://conf.researchr.org/home/icsa-2027",
+   "deadline": "2026-11-04",
+   "abstract": "2026-10-30",
+   "notification": "2026-12-15",
+   "start": "2027-03-08",
+   "end": "2027-03-12",
+   "location": "Sydney, Austrália",
+   "source": "https://conf.researchr.org/dates/icsa-2027",
+   "tracks": [
+    {
+     "track": "Software Architecture in Practice (Industry)",
+     "deadline": "2026-11-04",
+     "abstract": "2026-10-30",
+     "url": "https://conf.researchr.org/track/icsa-2027/icsa-2027-software-architecture-in-practice-track",
+     "submission_url": "https://easychair.org/conferences/?conf=icsa2027"
+    },
+    {
+     "track": "New and Emerging Ideas",
+     "deadline": "2026-12-20",
+     "abstract": "2026-12-16",
+     "url": "https://conf.researchr.org/track/icsa-2027/icsa-2027-new-and-emerging-ideas",
+     "submission_url": "https://easychair.org/conferences/?conf=icsa2027"
+    },
+    {
+     "track": "Posters",
+     "deadline": "2026-12-20",
+     "url": "https://conf.researchr.org/track/icsa-2027/icsa-2027-poster-track",
+     "submission_url": "https://easychair.org/conferences/?conf=icsa2027"
+    },
+    {
+     "track": "Artifact Evaluation",
+     "deadline": "2026-12-20",
+     "url": "https://conf.researchr.org/track/icsa-2027/icsa-artifacts-evaluation-2027"
+    },
+    {
+     "track": "Software Architecture Showcase",
+     "deadline": "2026-12-20",
+     "url": "https://conf.researchr.org/track/icsa-2027/icsa-2027-software-architecture-showcase",
+     "submission_url": "https://easychair.org/conferences/?conf=icsa2027"
+    },
+    {
+     "track": "Journal First",
+     "deadline": "2026-12-20",
+     "url": "https://conf.researchr.org/track/icsa-2027/icsa-2027-journal-first",
+     "submission_url": "https://easychair.org/conferences/?conf=icsa2027"
+    },
+    {
+     "track": "Early Career",
+     "deadline": "2027-01-15",
+     "url": "https://conf.researchr.org/track/icsa-2027/icsa-2027-early-career-track",
+     "submission_url": "https://easychair.org/conferences/?conf=icsa2027"
+    }
+   ],
+   "submission_url": "https://easychair.org/conferences/?conf=icsa2027",
+   "area": "SE"
+  },
+  {
+   "acronym": "iFS",
+   "year": 2027,
+   "group": "intl",
+   "csindex": true,
+   "name": "1st International Conference on Foundations and Formal Methods for Software and Systems",
+   "url": "https://etaps.org/2027/conferences/ifs/",
+   "deadline": "2026-10-15",
+   "notification": "2026-12-22",
+   "start": "2027-04-10",
+   "end": "2027-04-15",
+   "location": "Copenhague, Dinamarca",
+   "source": "https://www.etaps.org/2027/cfp",
+   "tracks": [
+    {
+     "track": "Artifact Evaluation (voluntária)",
+     "deadline": "2027-01-11",
+     "url": "https://www.etaps.org/2027/cfp"
+    }
+   ],
+   "submission_url": "https://easychair.org/conferences/?conf=ifs27",
+   "aka": "FASE",
+   "area": "SE"
+  },
+  {
+   "acronym": "CAIN",
+   "year": 2027,
+   "group": "intl",
+   "csindex": false,
+   "name": "6th IEEE/ACM International Conference on AI Engineering – Software Engineering for AI",
+   "url": "https://conf.researchr.org/home/cain-2027",
+   "deadline": "2026-10-30",
+   "notification": "2027-01-11",
+   "location": "Dublin, Irlanda",
+   "source": "https://conf.researchr.org/track/cain-2027/cain-2027-call-for-papers",
+   "tracks": [
+    {
+     "track": "Industry",
+     "deadline": "2026-11-06",
+     "url": "https://conf.researchr.org/track/cain-2027/cain-2027-industry-track",
+     "submission_url": "https://icse2027-cain-industry.hotcrp.com/"
+    },
+    {
+     "track": "Doctoral Symposium",
+     "deadline": "2026-11-06",
+     "url": "https://conf.researchr.org/track/cain-2027/cain-2027-doctoral-symposium",
+     "submission_url": "https://icse2027-cain-doctoral.hotcrp.com/"
+    },
+    {
+     "track": "Posters and Demos",
+     "deadline": "2026-11-06",
+     "url": "https://conf.researchr.org/track/cain-2027/cain-2027-call-for-posters",
+     "submission_url": "https://icse2027-cain-poster-and-demo.hotcrp.com/"
+    },
+    {
+     "track": "Journal-First",
+     "deadline": "2027-01-11",
+     "url": "https://conf.researchr.org/track/cain-2027/cain-2027-journal-first",
+     "submission_url": "https://icse2027-cain-journal-first.hotcrp.com/"
+    }
+   ],
+   "submission_url": "https://cain27.hotcrp.com/",
+   "area": "SE"
+  },
+  {
+   "acronym": "AIware",
+   "year": 2027,
+   "group": "intl",
+   "csindex": false,
+   "name": "4th ACM International Conference on AI-powered Software",
+   "url": "https://conf.researchr.org/home/aiware-2027",
+   "deadline": "2027-02-26",
+   "notification": "2027-04-16",
+   "start": "2027-07-13",
+   "end": "2027-07-14",
+   "location": "Shenzhen, China",
+   "source": "https://conf.researchr.org/dates/aiware-2027",
+   "area": "SE"
+  },
+  {
+   "acronym": "ACM CAIS",
+   "year": 2027,
+   "group": "intl",
+   "csindex": false,
+   "name": "2nd ACM Conference on AI and Agentic Systems",
+   "url": "https://caisconf.org/",
+   "deadline": null,
+   "previous_deadline": "2026-02-27",
+   "source": "https://www.caisconf.org/pages/cfp/",
+   "area": "SE"
+  },
+  {
+   "acronym": "ICFEM",
+   "year": 2027,
+   "group": "intl",
+   "csindex": false,
+   "name": "28th International Conference on Formal Engineering Methods",
+   "url": "https://icfem2026.github.io",
+   "deadline": null,
+   "previous_deadline": "2026-06-22",
+   "source": "https://icfem2026.github.io",
+   "area": "SE"
+  },
+  {
+   "acronym": "SBES",
+   "year": 2027,
+   "group": "br",
+   "csindex": false,
+   "name": "41º Simpósio Brasileiro de Engenharia de Software",
+   "url": "https://cbsoft.sbc.org.br/2027/",
+   "deadline": null,
+   "previous_deadline": "2026-05-04",
+   "start": "2027-09-27",
+   "end": "2027-10-01",
+   "location": "Belo Horizonte, MG",
+   "source": "https://cbsoft.sbc.org.br/2026/pt/symposiums/sbes/pesquisa/call",
+   "area": "SE"
+  },
+  {
+   "acronym": "SBLP",
+   "year": 2027,
+   "group": "br",
+   "csindex": false,
+   "name": "31º Simpósio Brasileiro de Linguagens de Programação",
+   "url": "https://cbsoft.sbc.org.br/2027/",
+   "deadline": null,
+   "previous_deadline": "2026-06-01",
+   "start": "2027-09-27",
+   "end": "2027-10-01",
+   "location": "Belo Horizonte, MG",
+   "source": "https://cbsoft.sbc.org.br/2026/pt/symposiums/sblp/call",
+   "area": "PL"
+  },
+  {
+   "acronym": "SBCARS",
+   "year": 2027,
+   "group": "br",
+   "csindex": false,
+   "name": "21º Simpósio Brasileiro de Componentes, Arquiteturas e Reutilização de Software",
+   "url": "https://cbsoft.sbc.org.br/2027/",
+   "deadline": null,
+   "previous_deadline": "2026-06-26",
+   "start": "2027-09-27",
+   "end": "2027-10-01",
+   "location": "Belo Horizonte, MG",
+   "source": "https://cbsoft.sbc.org.br/2026/pt/symposiums/sbcars/call",
+   "area": "SE"
+  },
+  {
+   "acronym": "SAST",
+   "year": 2027,
+   "group": "br",
+   "csindex": false,
+   "name": "12º Simpósio Brasileiro de Teste de Software Sistemático e Automatizado",
+   "url": "https://cbsoft.sbc.org.br/2027/",
+   "deadline": null,
+   "previous_deadline": "2026-07-01",
+   "start": "2027-09-27",
+   "end": "2027-10-01",
+   "location": "Belo Horizonte, MG",
+   "source": "https://cbsoft.sbc.org.br/2026/pt/symposiums/sast/call",
+   "area": "SE"
+  },
+  {
+   "acronym": "SBMF",
+   "year": 2027,
+   "group": "br",
+   "csindex": false,
+   "name": "30º Simpósio Brasileiro de Métodos Formais",
+   "url": "https://sbmf2026.github.io/",
+   "deadline": null,
+   "previous_deadline": "2026-08-14",
+   "source": "https://sbmf2026.github.io/",
+   "area": "SE"
+  },
+  {
+   "acronym": "ESEM",
+   "year": 2027,
+   "group": "intl",
+   "csindex": true,
+   "name": "21st ACM/IEEE International Symposium on Empirical Software Engineering and Measurement",
+   "url": "https://esem-conferences.org/",
+   "deadline": null,
+   "previous_deadline": "2026-05-18",
+   "source": "https://conf.researchr.org/track/eseiw-2026/eseiw-2026-esem---technical-track",
+   "area": "SE"
+  },
+  {
+   "acronym": "MODELS",
+   "year": 2027,
+   "group": "intl",
+   "csindex": true,
+   "name": "30th ACM/IEEE International Conference on Model Driven Engineering Languages and Systems",
+   "url": "https://conf.researchr.org/home/models-2027",
+   "deadline": "2027-03-19",
+   "abstract": "2027-03-12",
+   "notification": "2027-06-11",
+   "start": "2027-09-26",
+   "end": "2027-10-01",
+   "location": "Budapeste, Hungria",
+   "source": "https://conf.researchr.org/track/models-2027/models-2027-research-papers",
+   "submission_url": "https://easychair.org/conferences/?conf=models2027",
+   "area": "SE"
+  },
+  {
+   "acronym": "SANER",
+   "year": 2027,
+   "group": "intl",
+   "csindex": true,
+   "name": "34th IEEE International Conference on Software Analysis, Evolution and Reengineering",
+   "url": "https://conf.researchr.org/home/saner-2027",
+   "deadline": "2026-09-25",
+   "abstract": "2026-09-21",
+   "notification": "2026-12-01",
+   "start": "2027-03-09",
+   "end": "2027-03-12",
+   "location": "Richmond, EUA",
+   "source": "https://conf.researchr.org/dates/saner-2027",
+   "tracks": [
+    {
+     "track": "ERA (Early Research Achievement)",
+     "deadline": "2026-10-23",
+     "abstract": "2026-10-19",
+     "url": "https://conf.researchr.org/track/saner-2027/saner-2027-early-research-achievement-era--track",
+     "submission_url": "https://easychair.org/conferences/?conf=saner27tracks"
+    },
+    {
+     "track": "Short Papers and Posters",
+     "deadline": "2026-10-23",
+     "abstract": "2026-10-19",
+     "url": "https://conf.researchr.org/track/saner-2027/saner-2027-short-papers-and-posters-track",
+     "submission_url": "https://easychair.org/conferences/?conf=saner27tracks"
+    },
+    {
+     "track": "Tool Demos",
+     "deadline": "2026-10-23",
+     "abstract": "2026-10-19",
+     "url": "https://conf.researchr.org/track/saner-2027/saner-2027-tool-demo-track",
+     "submission_url": "https://easychair.org/conferences/?conf=saner27tracks"
+    },
+    {
+     "track": "Industry",
+     "deadline": "2026-10-23",
+     "abstract": "2026-10-19",
+     "url": "https://conf.researchr.org/track/saner-2027/saner-2027-industrial-track",
+     "submission_url": "https://easychair.org/conferences/?conf=saner27tracks"
+    },
+    {
+     "track": "RENE (Reproducibility Studies and Negative Results)",
+     "deadline": "2026-10-23",
+     "abstract": "2026-10-19",
+     "url": "https://conf.researchr.org/track/saner-2027/saner-2027-reproducibility-studies-and-negative-results-rene-track",
+     "submission_url": "https://easychair.org/conferences/?conf=saner27tracks"
+    },
+    {
+     "track": "Agentic AI4SE",
+     "deadline": "2026-10-23",
+     "abstract": "2026-10-19",
+     "url": "https://conf.researchr.org/track/saner-2027/saner-2027-agentic-ai4se-track",
+     "submission_url": "https://easychair.org/conferences/?conf=saner27tracks"
+    },
+    {
+     "track": "Registered Reports",
+     "deadline": "2026-11-06",
+     "abstract": "2026-10-30",
+     "url": "https://conf.researchr.org/track/saner-2027/saner-2027-registered-report-track",
+     "submission_url": "https://easychair.org/conferences/?conf=saner27tracks"
+    },
+    {
+     "track": "Journal First",
+     "deadline": "2026-12-08",
+     "url": "https://conf.researchr.org/track/saner-2027/saner-2027-journal-first-track",
+     "submission_url": "https://easychair.org/conferences/?conf=saner27tracks"
+    },
+    {
+     "track": "Doctoral Symposium",
+     "deadline": "2026-12-18",
+     "url": "https://conf.researchr.org/track/saner-2027/saner-2027-doctoral-symposium-track",
+     "submission_url": "https://easychair.org/conferences/?conf=saner27tracks"
+    }
+   ],
+   "submission_url": "https://easychair.org/my/conference?conf=saner27",
+   "area": "SE"
+  },
+  {
+   "acronym": "RE",
+   "year": 2027,
+   "group": "intl",
+   "csindex": true,
+   "name": "35th IEEE International Requirements Engineering Conference",
+   "url": "https://conf.researchr.org/home/RE-2027",
+   "deadline": "2027-03-01",
+   "abstract": "2027-02-22",
+   "notification": "2027-05-14",
+   "start": "2027-08-23",
+   "end": "2027-08-27",
+   "location": "Milão, Itália",
+   "source": "https://conf.researchr.org/track/RE-2027/RE-2027-papers",
+   "tracks": [
+    {
+     "track": "Industry Innovation",
+     "deadline": "2027-03-19",
+     "abstract": "2027-03-12",
+     "url": "https://conf.researchr.org/track/RE-2027/RE-2027-industry-innovation-track"
+    },
+    {
+     "track": "RE@Next!",
+     "deadline": "2027-03-19",
+     "abstract": "2027-03-12",
+     "url": "https://conf.researchr.org/track/RE-2027/RE-2027-re-next",
+     "submission_url": "https://easychair.org/conferences/?conf=re27"
+    },
+    {
+     "track": "Journal-First",
+     "deadline": "2027-04-19",
+     "url": "https://conf.researchr.org/track/RE-2027/RE-2027-journal-first",
+     "submission_url": "https://easychair.org/conferences/?conf=re27"
+    },
+    {
+     "track": "Doctoral Symposium",
+     "deadline": "2027-06-03",
+     "url": "https://conf.researchr.org/track/RE-2027/RE-2027-doctoral-symposium"
+    },
+    {
+     "track": "Posters and Tool Demos",
+     "deadline": "2027-06-03",
+     "url": "https://conf.researchr.org/track/RE-2027/RE-2027-posters-and-tool-demos",
+     "submission_url": "https://easychair.org/conferences/?conf=re27"
+    },
+    {
+     "track": "Artifacts",
+     "deadline": "2027-06-07",
+     "url": "https://conf.researchr.org/track/RE-2027/RE-2027-artifacts",
+     "submission_url": "https://easychair.org/conferences/?conf=re27"
+    },
+    {
+     "track": "RE Open Dataset",
+     "deadline": "2027-06-07",
+     "url": "https://conf.researchr.org/track/RE-2027/RE-2027-re-open-dataset-track",
+     "submission_url": "https://easychair.org/conferences/?conf=re27"
+    }
+   ],
+   "submission_url": "https://easychair.org/conferences/?conf=re27",
+   "area": "SE"
+  },
+  {
+   "acronym": "VARIABILITY",
+   "year": 2027,
+   "group": "intl",
+   "csindex": true,
+   "name": "International Conference on Software and Systems Reuse, Product Lines, and Configuration",
+   "url": "https://conf.researchr.org/home/variability-2027",
+   "deadline": "2027-04-02",
+   "notification": "2027-06-01",
+   "start": "2027-09-28",
+   "end": "2027-10-02",
+   "location": "Budapeste, Hungria",
+   "source": "https://conf.researchr.org/track/variability-2027/variability-2027-papers",
+   "cycles": [
+    {
+     "label": "1º ciclo",
+     "deadline": "2027-01-07",
+     "notification": "2027-03-01"
+    },
+    {
+     "label": "2º ciclo",
+     "deadline": "2027-04-02",
+     "notification": "2027-06-01"
+    }
+   ],
+   "submission_url": "https://easychair.org/conferences/?conf=variability2027",
+   "aka": "SPLC",
+   "area": "SE"
+  },
+  {
+   "acronym": "ICPC",
+   "year": 2027,
+   "group": "intl",
+   "csindex": true,
+   "name": "35th IEEE/ACM International Conference on Program Comprehension",
+   "url": "https://conf.researchr.org/home/icpc-2027",
+   "deadline": "2026-11-05",
+   "abstract": "2026-10-29",
+   "notification": "2027-01-14",
+   "start": "2027-04-25",
+   "end": "2027-04-26",
+   "location": "Dublin, Irlanda",
+   "source": "https://conf.researchr.org/track/icpc-2027/icpc-2027-research-track",
+   "tracks": [
+    {
+     "track": "ERA",
+     "deadline": "2026-11-26",
+     "abstract": "2026-11-19",
+     "url": "https://conf.researchr.org/track/icpc-2027/icpc-2027-early-research-achievements--era-",
+     "submission_url": "https://icpc27-era.hotcrp.com/"
+    },
+    {
+     "track": "Tool Demos",
+     "deadline": "2026-11-26",
+     "url": "https://conf.researchr.org/track/icpc-2027/icpc-2027-tool-demonstration",
+     "submission_url": "https://icpc2027-td.hotcrp.com"
+    },
+    {
+     "track": "RENE",
+     "deadline": "2026-12-18",
+     "abstract": "2026-12-11",
+     "url": "https://conf.researchr.org/track/icpc-2027/icpc-2027-replications-and-negative-results--rene-",
+     "submission_url": "https://icpc2027-rene.hotcrp.com"
+    },
+    {
+     "track": "Journal-First",
+     "deadline": "2027-01-16",
+     "url": "https://conf.researchr.org/track/icpc-2027/icpc-2027-journal-first",
+     "submission_url": "https://icpc2027-jf.hotcrp.com/"
+    }
+   ],
+   "submission_url": "https://icpc2027-technical.hotcrp.com",
+   "area": "SE"
+  },
+  {
+   "acronym": "ICST",
+   "year": 2027,
+   "group": "intl",
+   "csindex": true,
+   "name": "20th IEEE International Conference on Software Testing, Verification and Validation",
+   "url": "https://conf.researchr.org/home/icst-2027",
+   "deadline": "2026-11-02",
+   "notification": "2026-12-22",
+   "start": "2027-05-17",
+   "end": "2027-05-21",
+   "location": "San Sebastián, Espanha",
+   "source": "https://conf.researchr.org/track/icst-2027/icst-2027-research-papers",
+   "tracks": [
+    {
+     "track": "Education",
+     "deadline": "2027-01-13",
+     "url": "https://conf.researchr.org/track/icst-2027/icst-2027-education",
+     "submission_url": "https://easychair.org/conferences/?conf=icst2027"
+    },
+    {
+     "track": "NIER",
+     "deadline": "2027-01-13",
+     "url": "https://conf.researchr.org/track/icst-2027/icst-2027-nier",
+     "submission_url": "https://easychair.org/conferences/?conf=icst2027"
+    },
+    {
+     "track": "Challenge Competition (participants)",
+     "deadline": "2027-01-15",
+     "url": "https://conf.researchr.org/track/icst-2027/icst-2027-challenge-competition-track"
+    },
+    {
+     "track": "Challenge Competition (tool papers)",
+     "deadline": "2027-02-28",
+     "url": "https://conf.researchr.org/track/icst-2027/icst-2027-challenge-competition-track"
+    },
+    {
+     "track": "Industry",
+     "deadline": "2027-01-21",
+     "url": "https://conf.researchr.org/track/icst-2027/icst-2027-industry",
+     "submission_url": "https://icst2027-industry.hotcrp.com/"
+    },
+    {
+     "track": "Registered Reports",
+     "deadline": "2027-02-04",
+     "abstract": "2027-01-28",
+     "url": "https://conf.researchr.org/track/icst-2027/icst-2027-registered-reports",
+     "submission_url": "https://easychair.org/my/conference?conf=icst2027"
+    },
+    {
+     "track": "Future of Software Testing",
+     "deadline": "2027-02-12",
+     "url": "https://conf.researchr.org/track/icst-2027/icst-2027-future-of-software-testing"
+    },
+    {
+     "track": "Testing Tools and Data Showcase",
+     "deadline": "2027-02-12",
+     "url": "https://conf.researchr.org/track/icst-2027/icst-2027-testing-tools-and-data-showcase"
+    },
+    {
+     "track": "Journal-First",
+     "deadline": "2027-03-05",
+     "url": "https://conf.researchr.org/track/icst-2027/icst-2027-journal-first-papers",
+     "submission_url": "https://easychair.org/conferences/?conf=icst2027"
+    },
+    {
+     "track": "Posters",
+     "deadline": "2027-03-06",
+     "url": "https://conf.researchr.org/track/icst-2027/icst-2027-posters"
+    },
+    {
+     "track": "Doctoral Symposium",
+     "deadline": "2027-03-19",
+     "url": "https://conf.researchr.org/track/icst-2027/icst-2027-doctoral-symposium",
+     "submission_url": "https://easychair.org/conferences/?conf=icst2027"
+    }
+   ],
+   "submission_url": "https://icst2027.hotcrp.com/",
+   "area": "SE"
+  },
+  {
+   "acronym": "CIbSE",
+   "year": 2027,
+   "group": "intl",
+   "csindex": false,
+   "name": "XXX Conferência Ibero-Americana em Engenharia de Software",
+   "url": "https://conf.researchr.org/home/cibse-2027",
+   "deadline": "2027-01-18",
+   "abstract": "2027-01-11",
+   "notification": "2027-03-08",
+   "start": "2027-05-10",
+   "end": "2027-05-14",
+   "location": "Viña del Mar, Chile",
+   "submission_url": "https://easychair.org/conferences/?conf=cibse2027",
+   "source": "https://conf.researchr.org/dates/cibse-2027",
+   "tracks": [
+    {
+     "track": "Journal First",
+     "deadline": "2027-02-01",
+     "url": "https://conf.researchr.org/track/cibse-2027/cibse-2027-journal-first",
+     "submission_url": "https://easychair.org/conferences/?conf=cibse2027"
+    },
+    {
+     "track": "Doctoral Symposium",
+     "deadline": "2027-02-01",
+     "url": "https://conf.researchr.org/track/cibse-2027/cibse-2027-doctoral-symposium",
+     "submission_url": "https://easychair.org/conferences/?conf=cibse2027"
+    },
+    {
+     "track": "Posters and Projects",
+     "deadline": "2027-02-18",
+     "abstract": "2027-01-11",
+     "url": "https://conf.researchr.org/track/cibse-2027/cibse-2027-posters-and-projects"
+    }
+   ],
+   "area": "SE"
+  },
+  {
+   "acronym": "SBSC",
+   "year": 2027,
+   "group": "br",
+   "csindex": false,
+   "name": "XXII Simpósio Brasileiro de Sistemas Colaborativos",
+   "url": "https://sbsc.sbc.org.br/2027",
+   "deadline": "2026-12-15",
+   "notification": "2027-02-25",
+   "start": "2027-06-07",
+   "end": "2027-06-11",
+   "location": "Recife, PE",
+   "submission_url": "https://jems3.sbc.org.br/sbsc-artigosdepesquisa2027",
+   "source": "https://sbsc.sbc.org.br/2027/index.php/artigos-de-pesquisa/",
+   "tracks": [
+    {
+     "track": "Ideias Inovadoras e Resultados Emergentes",
+     "deadline": "2026-12-15",
+     "url": "https://sbsc.sbc.org.br/2027/index.php/ideias-inovadoras-e-resultados-emergentes/",
+     "submission_url": "https://jems3.sbc.org.br/sbsc-iire"
+    }
+   ],
+   "area": "SE"
+  },
+  {
+   "acronym": "PLDI",
+   "year": 2027,
+   "name": "ACM SIGPLAN Conference on Programming Language Design and Implementation",
+   "url": "https://pldi27.sigplan.org",
+   "deadline": "2026-11-12",
+   "notification": "2027-03-04",
+   "start": "2027-06-05",
+   "end": "2027-06-11",
+   "location": "Atlanta, EUA",
+   "submission_url": "https://pldi2027.hotcrp.com",
+   "source": "https://conf.researchr.org/dates/pldi-2027",
+   "area": "PL",
+   "group": "intl",
+   "csindex": true
+  },
+  {
+   "acronym": "POPL",
+   "year": 2027,
+   "name": "ACM SIGPLAN Symposium on Principles of Programming Languages",
+   "url": "https://popl27.sigplan.org",
+   "deadline": "2026-07-09",
+   "notification": "2026-10-05",
+   "start": "2027-01-10",
+   "end": "2027-01-16",
+   "location": "Cidade do México, México",
+   "submission_url": "https://popl27.hotcrp.com",
+   "source": "https://popl27.sigplan.org/dates",
+   "tracks": [
+    {
+     "track": "Artifact Evaluation",
+     "deadline": "2026-10-12",
+     "abstract": "2026-10-07",
+     "url": "https://popl27.sigplan.org/track/POPL-2027-artifact-evaluation",
+     "submission_url": "https://popl27aec.hotcrp.com/"
+    },
+    {
+     "track": "Student Research Competition",
+     "deadline": "2026-10-12",
+     "url": "https://popl27.sigplan.org/track/POPL-2027-student-research-competition",
+     "submission_url": "https://popl27src.hotcrp.com/"
+    }
+   ],
+   "area": "PL",
+   "group": "intl",
+   "csindex": true
+  },
+  {
+   "acronym": "OOPSLA",
+   "year": 2027,
+   "name": "ACM SIGPLAN Conference on Object-Oriented Programming, Systems, Languages, and Applications (SPLASH 2027)",
+   "url": "https://2027.splashcon.org/track/splashoopsla2027",
+   "deadline": "2027-04-07",
+   "notification": "2027-07-02",
+   "cycles": [
+    {
+     "label": "1º ciclo",
+     "deadline": "2026-10-14",
+     "notification": "2026-12-18"
+    },
+    {
+     "label": "2º ciclo",
+     "deadline": "2027-04-07",
+     "notification": "2027-07-02"
+    }
+   ],
+   "start": "2027-10-10",
+   "end": "2027-10-15",
+   "location": "Praga, Tchéquia",
+   "submission_url": "https://oopsla27.hotcrp.com/",
+   "source": "https://conf.researchr.org/dates/splash-2027",
+   "tracks": [
+    {
+     "track": "Artifact Evaluation (1º ciclo)",
+     "deadline": "2027-01-26",
+     "url": "https://2027.splashcon.org/track/splash-2027-artifact-evaluation"
+    },
+    {
+     "track": "Artifact Evaluation (2º ciclo)",
+     "deadline": "2027-08-03",
+     "url": "https://2027.splashcon.org/track/splash-2027-artifact-evaluation"
+    }
+   ],
+   "area": "PL",
+   "group": "intl",
+   "csindex": true
+  },
+  {
+   "acronym": "PPoPP",
+   "year": 2027,
+   "name": "32nd ACM SIGPLAN Annual Symposium on Principles and Practice of Parallel Programming",
+   "url": "https://ppopp27.sigplan.org",
+   "deadline": "2026-08-03",
+   "notification": "2026-10-26",
+   "start": "2027-03-20",
+   "end": "2027-03-24",
+   "location": "Salt Lake City, EUA",
+   "submission_url": "https://ppopp27-summer.hotcrp.com/",
+   "source": "https://conf.researchr.org/dates/ppopp-2027",
+   "tracks": [
+    {
+     "track": "Artifact Evaluation",
+     "deadline": "2026-11-09",
+     "url": "https://ppopp27.sigplan.org/track/PPoPP-2027-artifact-evaluation",
+     "submission_url": "https://ppopp27ae.hotcrp.com/"
+    }
+   ],
+   "area": "PL",
+   "group": "intl",
+   "csindex": true
+  },
+  {
+   "acronym": "ICFP",
+   "year": 2027,
+   "name": "ACM SIGPLAN International Conference on Functional Programming",
+   "url": "https://icfp27.sigplan.org",
+   "deadline": "2027-02-25",
+   "notification": "2027-05-07",
+   "start": "2027-09-26",
+   "end": "2027-10-01",
+   "location": "Nijmegen, Holanda",
+   "submission_url": "https://icfp27.hotcrp.com",
+   "source": "https://conf.researchr.org/dates/icfp-2027",
+   "area": "PL",
+   "group": "intl",
+   "csindex": true
+  },
+  {
+   "acronym": "ECOOP",
+   "year": 2027,
+   "name": "European Conference on Object-Oriented Programming",
+   "url": "https://2027.ecoop.org",
+   "deadline": "2027-02-11",
+   "notification": "2027-04-08",
+   "cycles": [
+    {
+     "label": "1º ciclo",
+     "deadline": "2026-11-19",
+     "notification": "2027-01-28"
+    },
+    {
+     "label": "2º ciclo",
+     "deadline": "2027-02-11",
+     "notification": "2027-04-08"
+    }
+   ],
+   "start": "2027-06-28",
+   "end": "2027-07-02",
+   "location": "Turim, Itália",
+   "submission_url": "https://ecoop27.hotcrp.com/",
+   "source": "https://conf.researchr.org/dates/ecoop-2027",
+   "tracks": [
+    {
+     "track": "Artifact Evaluation (1º ciclo)",
+     "deadline": "2027-02-05",
+     "url": "https://2027.ecoop.org/track/ecoop-2027-artifact-evaluation",
+     "submission_url": "https://ecoop27aec.hotcrp.com"
+    },
+    {
+     "track": "Artifact Evaluation (2º ciclo)",
+     "deadline": "2027-04-15",
+     "url": "https://2027.ecoop.org/track/ecoop-2027-artifact-evaluation",
+     "submission_url": "https://ecoop27aec.hotcrp.com"
+    }
+   ],
+   "area": "PL",
+   "group": "intl",
+   "csindex": true
+  },
+  {
+   "acronym": "CGO",
+   "year": 2027,
+   "name": "IEEE/ACM International Symposium on Code Generation and Optimization",
+   "url": "https://2027.cgo.org",
+   "deadline": "2026-09-10",
+   "notification": "2026-11-09",
+   "cycles": [
+    {
+     "label": "1º ciclo",
+     "deadline": "2026-06-11",
+     "notification": "2026-08-03"
+    },
+    {
+     "label": "2º ciclo",
+     "deadline": "2026-09-10",
+     "notification": "2026-11-09"
+    }
+   ],
+   "start": "2027-03-20",
+   "end": "2027-03-24",
+   "location": "Salt Lake City, EUA",
+   "submission_url": "https://cgo27.hotcrp.com/",
+   "source": "https://conf.researchr.org/dates/cgo-2027",
+   "tracks": [
+    {
+     "track": "Artifact Evaluation (1º ciclo)",
+     "deadline": "2026-09-01",
+     "url": "https://2027.cgo.org/track/cgo-2027-artifact-evaluation",
+     "submission_url": "https://cgo27ae.hotcrp.com/"
+    },
+    {
+     "track": "Artifact Evaluation (2º ciclo)",
+     "deadline": "2026-11-16",
+     "url": "https://2027.cgo.org/track/cgo-2027-artifact-evaluation",
+     "submission_url": "https://cgo27ae.hotcrp.com/"
+    },
+    {
+     "track": "Student Research Competition",
+     "deadline": "2027-01-15",
+     "url": "https://2027.cgo.org/track/cgo-2027-student-research-competition",
+     "submission_url": "https://cgo27src.hotcrp.com"
+    }
+   ],
+   "area": "PL",
+   "group": "intl",
+   "csindex": true
+  },
+  {
+   "acronym": "GPCE",
+   "year": 2027,
+   "name": "ACM SIGPLAN International Conference on Generative Programming: Concepts & Experiences",
+   "url": "https://2027.splashcon.org/home/gpce-2027",
+   "deadline": null,
+   "previous_deadline": "2026-03-12",
+   "source": "https://2026.ecoop.org/home/gpce-2026",
+   "area": "PL",
+   "group": "intl",
+   "csindex": true
+  },
+  {
+   "acronym": "ESOP",
+   "year": 2027,
+   "name": "36th European Symposium on Programming (ETAPS 2027)",
+   "url": "https://etaps.org/2027/conferences/esop/",
+   "deadline": "2026-10-15",
+   "notification": "2026-12-22",
+   "cycles": [
+    {
+     "label": "1º ciclo",
+     "deadline": "2026-05-28",
+     "notification": "2026-08-06"
+    },
+    {
+     "label": "2º ciclo",
+     "deadline": "2026-10-15",
+     "notification": "2026-12-22"
+    }
+   ],
+   "start": "2027-04-12",
+   "end": "2027-04-15",
+   "location": "Copenhague, Dinamarca",
+   "submission_url": "https://esop27.hotcrp.com/",
+   "source": "https://etaps.org/2027/cfp",
+   "tracks": [
+    {
+     "track": "Artifact Evaluation (voluntária)",
+     "deadline": "2027-01-11",
+     "url": "https://etaps.org/2027/cfp"
+    }
+   ],
+   "area": "PL",
+   "group": "intl",
+   "csindex": true
+  },
+  {
+   "acronym": "SIGCSE TS",
+   "aka": "SIGCSE",
+   "year": 2027,
+   "name": "58th ACM Technical Symposium on Computer Science Education",
+   "url": "https://2027.sigcse-ts.acm.org/",
+   "deadline": "2026-07-03",
+   "abstract": "2026-06-26",
+   "notification": "2026-09-14",
+   "start": "2027-02-17",
+   "end": "2027-02-20",
+   "location": "Sacramento, EUA",
+   "submission_url": "https://easychair.org/conferences/?conf=sigcsets2027",
+   "source": "https://2027.sigcse-ts.acm.org/",
+   "tracks": [
+    {
+     "track": "Panels",
+     "deadline": "2026-07-03",
+     "url": "https://2027.sigcse-ts.acm.org/track/sigcse-ts-2027-panels",
+     "submission_url": "https://easychair.org/conferences/?conf=sigcsets2027"
+    },
+    {
+     "track": "Special Sessions",
+     "deadline": "2026-07-03",
+     "url": "https://2027.sigcse-ts.acm.org/track/sigcse-ts-2027-special-sessions",
+     "submission_url": "https://easychair.org/conferences/?conf=sigcsets2027"
+    },
+    {
+     "track": "Tutorials",
+     "deadline": "2026-07-03",
+     "url": "https://2027.sigcse-ts.acm.org/track/sigcse-ts-2027-tutorials",
+     "submission_url": "https://easychair.org/conferences/?conf=sigcsets2027"
+    },
+    {
+     "track": "Posters",
+     "deadline": "2026-09-30",
+     "url": "https://2027.sigcse-ts.acm.org/track/sigcse-ts-2027-posters",
+     "submission_url": "https://easychair.org/conferences/?conf=sigcsets2027"
+    },
+    {
+     "track": "Lightning Talks",
+     "deadline": "2026-09-30",
+     "url": "https://2027.sigcse-ts.acm.org/track/sigcse-ts-2027-lightning-talks",
+     "submission_url": "https://easychair.org/conferences/?conf=sigcsets2027"
+    },
+    {
+     "track": "Nifty Assignments",
+     "deadline": "2026-09-30",
+     "url": "https://2027.sigcse-ts.acm.org/track/sigcse-ts-2027-nifty-assignments",
+     "submission_url": "https://easychair.org/conferences/?conf=sigcsets2027"
+    },
+    {
+     "track": "Birds of a Feather",
+     "deadline": "2026-09-30",
+     "url": "https://2027.sigcse-ts.acm.org/track/sigcse-ts-2027-birds-of-a-feather",
+     "submission_url": "https://easychair.org/conferences/?conf=sigcsets2027"
+    },
+    {
+     "track": "Demos",
+     "deadline": "2026-09-30",
+     "url": "https://2027.sigcse-ts.acm.org/track/sigcse-ts-2027-demos",
+     "submission_url": "https://easychair.org/conferences/?conf=sigcsets2027"
+    },
+    {
+     "track": "ACM Student Research Competition",
+     "deadline": "2026-09-30",
+     "url": "https://2027.sigcse-ts.acm.org/track/sigcse-ts-2027-acm-student-research-competition",
+     "submission_url": "https://easychair.org/conferences/?conf=sigcsets2027"
+    },
+    {
+     "track": "Doctoral Consortium",
+     "deadline": "2026-09-30",
+     "url": "https://2027.sigcse-ts.acm.org/track/sigcse-ts-2027-doctoral-consortium",
+     "submission_url": "https://easychair.org/conferences/?conf=sigcsets2027"
+    },
+    {
+     "track": "Collaborative Project Incubators",
+     "deadline": "2026-09-30",
+     "url": "https://2027.sigcse-ts.acm.org/track/sigcse-ts-2027-collaborative-project-incubators--cpi-",
+     "submission_url": "https://easychair.org/conferences/?conf=sigcsets2027"
+    }
+   ],
+   "area": "Edu",
+   "group": "intl",
+   "csindex": true
+  },
+  {
+   "acronym": "ITiCSE",
+   "year": 2027,
+   "name": "32nd Annual ACM Conference on Innovation and Technology in Computer Science Education",
+   "url": "https://iticse.acm.org/2027/",
+   "deadline": "2027-01-18",
+   "abstract": "2027-01-11",
+   "notification": "2027-03-15",
+   "start": "2027-07-12",
+   "end": "2027-07-14",
+   "location": "Glasgow, Reino Unido",
+   "submission_url": "https://easychair.org/conferences/?conf=iticse2027",
+   "source": "https://iticse.acm.org/2027/call-for-participation/",
+   "tracks": [
+    {
+     "track": "Working Group proposals",
+     "deadline": "2027-01-11",
+     "url": "https://iticse.acm.org/2027/call-for-working-groups/",
+     "submission_url": "https://easychair.org/conferences/?conf=iticse2027"
+    },
+    {
+     "track": "Panels",
+     "deadline": "2027-03-15",
+     "url": "https://iticse.acm.org/2027/call-for-panels/",
+     "submission_url": "https://easychair.org/conferences/?conf=iticse2027"
+    },
+    {
+     "track": "Posters",
+     "deadline": "2027-03-15",
+     "url": "https://iticse.acm.org/2027/call-for-posters/",
+     "submission_url": "https://easychair.org/conferences/?conf=iticse2027"
+    },
+    {
+     "track": "Tips, Techniques & Courseware",
+     "deadline": "2027-03-15",
+     "url": "https://iticse.acm.org/2027/call-for-tips-techniques-and-courseware/",
+     "submission_url": "https://easychair.org/conferences/?conf=iticse2027"
+    },
+    {
+     "track": "Doctoral Consortium",
+     "deadline": "2027-03-15",
+     "url": "https://iticse.acm.org/2027/doctoral-consortium/",
+     "submission_url": "https://easychair.org/conferences/?conf=iticse2027"
+    }
+   ],
+   "area": "Edu",
+   "group": "intl",
+   "csindex": true
+  },
+  {
+   "acronym": "ICER",
+   "year": 2027,
+   "name": "23rd Annual ACM Conference on International Computing Education Research",
+   "url": "https://2027.icer.acm.org/",
+   "deadline": "2027-04-09",
+   "abstract": "2027-04-02",
+   "notification": "2027-05-28",
+   "start": "2027-08-02",
+   "end": "2027-08-05",
+   "location": "Sacramento, EUA",
+   "source": "https://2027.icer.acm.org/track/icer-2027-papers",
+   "tracks": [
+    {
+     "track": "Lightning Talks & Posters",
+     "deadline": null,
+     "url": "https://2027.icer.acm.org/"
+    },
+    {
+     "track": "Doctoral Consortium",
+     "deadline": null,
+     "url": "https://2027.icer.acm.org/"
+    }
+   ],
+   "area": "Edu",
+   "group": "intl",
+   "csindex": true
+  },
+  {
+   "acronym": "SBSI",
+   "year": 2027,
+   "area": "SE",
+   "group": "br",
+   "csindex": false,
+   "name": "XXIII Simpósio Brasileiro de Sistemas de Informação",
+   "url": "https://sbsi.sbc.org.br/2027/",
+   "deadline": "2026-09-30",
+   "abstract": "2026-09-21",
+   "notification": "2026-11-30",
+   "start": "2027-05-17",
+   "end": "2027-05-20",
+   "location": "Campo Grande, MS",
+   "submission_url": "https://jems3.sbc.org.br/events/693",
+   "source": "https://sbsi.sbc.org.br/2027/chamadas/chamada-pesquisa",
+   "tracks": [
+    {
+     "track": "Novas Ideias e Resultados Emergentes",
+     "deadline": "2027-01-29",
+     "url": "https://sbsi.sbc.org.br/2027/chamadas/chamada-nire",
+     "submission_url": "https://jems3.sbc.org.br/events/695"
+    },
+    {
+     "track": "Indústria e Inovação",
+     "deadline": "2027-01-29",
+     "url": "https://sbsi.sbc.org.br/2027/chamadas/chamada-industria-inovacao",
+     "submission_url": "https://jems3.sbc.org.br/sbsi-tii2027"
+    },
+    {
+     "track": "Concurso de Teses, Dissertações e TCCs",
+     "deadline": "2027-01-29",
+     "url": "https://sbsi.sbc.org.br/2027/chamadas/chamada-ctdg",
+     "submission_url": "https://jems3.sbc.org.br/ctdg-si2027"
+    },
+    {
+     "track": "Grandes Desafios em SI no Brasil",
+     "deadline": null,
+     "url": "https://sbsi.sbc.org.br/2027/"
+    }
+   ]
+  },
+  {
+   "acronym": "CBIE",
+   "aka": "SBIE",
+   "year": 2027,
+   "area": "Edu",
+   "group": "br",
+   "csindex": false,
+   "name": "XVI Congresso Brasileiro de Informática na Educação",
+   "url": "https://www.sbc.org.br/evento/xvi-congresso-brasileiro-de-informatica-na-educacao-cbie-2027/",
+   "deadline": null,
+   "previous_deadline": "2026-06-01",
+   "start": "2027-11-08",
+   "end": "2027-11-12",
+   "location": "São Paulo, SP",
+   "source": "https://cbie.sbc.org.br/2026/index.php/sbie/"
+  },
+  {
+   "acronym": "IJCAI",
+   "year": 2027,
+   "area": "CGI",
+   "group": "intl",
+   "csindex": false,
+   "name": "International Joint Conference on Artificial Intelligence",
+   "url": "https://2027.ijcai.org/",
+   "deadline": "2027-01-11",
+   "start": "2027-08-07",
+   "end": "2027-08-13",
+   "location": "Kyoto, Japão",
+   "source": "https://cgi.gustavopinto.org/"
+  },
+  {
+   "acronym": "SIGMOD",
+   "year": 2028,
+   "area": "CGI",
+   "group": "intl",
+   "csindex": false,
+   "name": "ACM SIGMOD International Conference on Management of Data",
+   "url": "https://2028.sigmod.org/",
+   "deadline": "2027-01-17",
+   "start": "2028-06-17",
+   "end": "2028-06-23",
+   "location": "Seul, Coreia do Sul",
+   "deadline_label": "1º ciclo",
+   "source": "https://cgi.gustavopinto.org/"
+  },
+  {
+   "acronym": "SIGIR",
+   "year": 2027,
+   "area": "CGI",
+   "group": "intl",
+   "csindex": false,
+   "name": "International ACM SIGIR Conference on Research and Development in Information Retrieval",
+   "url": "https://sigir2027.org",
+   "deadline": "2027-01-21",
+   "location": "San Jose, EUA",
+   "dates_text": "julho de 2027",
+   "source": "https://cgi.gustavopinto.org/"
+  },
+  {
+   "acronym": "ICML",
+   "year": 2027,
+   "area": "CGI",
+   "group": "intl",
+   "csindex": false,
+   "name": "International Conference on Machine Learning",
+   "url": "https://icml.cc/Conferences/2027",
+   "deadline": "2027-01-22",
+   "start": "2027-07-31",
+   "end": "2027-08-06",
+   "location": "Rio de Janeiro, RJ",
+   "source": "https://cgi.gustavopinto.org/"
+  },
+  {
+   "acronym": "ICWE",
+   "year": 2027,
+   "area": "CGI",
+   "group": "intl",
+   "csindex": false,
+   "name": "International Conference on Web Engineering",
+   "url": "https://icwe2027.webengineering.org/",
+   "deadline": "2027-02-15",
+   "start": "2027-06-15",
+   "end": "2027-06-18",
+   "location": "Izola, Eslovênia",
+   "abstract": "2027-02-08",
+   "source": "https://cgi.gustavopinto.org/"
+  },
+  {
+   "acronym": "Deep Learning Indaba",
+   "year": 2027,
+   "area": "CGI",
+   "group": "intl",
+   "csindex": false,
+   "name": "Deep Learning Indaba",
+   "url": "https://deeplearningindaba.com",
+   "deadline": null,
+   "previous_deadline": "2026-04-20",
+   "source": "https://cgi.gustavopinto.org/"
+  },
+  {
+   "acronym": "ISWC",
+   "year": 2027,
+   "area": "CGI",
+   "group": "intl",
+   "csindex": false,
+   "name": "International Semantic Web Conference",
+   "url": "https://iswc2027.semanticweb.org/",
+   "deadline": null,
+   "start": "2027-10-24",
+   "end": "2027-10-28",
+   "location": "Montevidéu, Uruguai",
+   "previous_deadline": "2026-05-07",
+   "source": "https://cgi.gustavopinto.org/"
+  },
+  {
+   "acronym": "NeurIPS",
+   "year": 2027,
+   "area": "CGI",
+   "group": "intl",
+   "csindex": false,
+   "name": "Conference on Neural Information Processing Systems",
+   "url": "https://neurips.cc/Conferences/FutureMeetings",
+   "deadline": null,
+   "location": "Europa (cidade a anunciar)",
+   "dates_text": "dezembro de 2027",
+   "previous_deadline": "2026-05-06",
+   "source": "https://cgi.gustavopinto.org/"
+  },
+  {
+   "acronym": "TheWebConf",
+   "year": 2028,
+   "area": "CGI",
+   "group": "intl",
+   "csindex": false,
+   "name": "ACM Web Conference",
+   "url": "https://www.sigweb.org/2026/01/28/announcement-of-the-venue-for-acm-webconf-2028/",
+   "deadline": null,
+   "location": "Edmonton, Canadá",
+   "target": true,
+   "aka": "WWW",
+   "source": "https://cgi.gustavopinto.org/"
+  },
+  {
+   "acronym": "CHI",
+   "year": 2028,
+   "area": "CGI",
+   "group": "intl",
+   "csindex": false,
+   "name": "ACM CHI Conference on Human Factors in Computing Systems",
+   "url": "https://chi2028.acm.org/",
+   "deadline": null,
+   "start": "2028-05-08",
+   "end": "2028-05-12",
+   "location": "Cidade do Cabo, África do Sul",
+   "target": true,
+   "source": "https://cgi.gustavopinto.org/"
+  },
+  {
+   "acronym": "NeurIPS",
+   "year": 2028,
+   "area": "CGI",
+   "group": "intl",
+   "csindex": false,
+   "name": "Conference on Neural Information Processing Systems",
+   "url": "https://neurips.cc/Conferences/FutureMeetings",
+   "deadline": null,
+   "location": "oeste dos EUA (cidade a anunciar)",
+   "source": "https://cgi.gustavopinto.org/"
+  },
+  {
+   "acronym": "KHIPU",
+   "year": 2027,
+   "area": "CGI",
+   "group": "intl",
+   "csindex": false,
+   "name": "Latin American Meeting in Artificial Intelligence",
+   "url": "https://khipu.ai/",
+   "deadline": "2026-09-07",
+   "start": "2027-04-05",
+   "end": "2027-04-09",
+   "location": "São Paulo, SP",
+   "deadline_label": "inscrição",
+   "source": "https://cgi.gustavopinto.org/"
+  },
+  {
+   "acronym": "FAccT",
+   "year": 2027,
+   "area": "CGI",
+   "group": "intl",
+   "csindex": false,
+   "name": "ACM Conference on Fairness, Accountability, and Transparency",
+   "url": "https://facctconference.org/2027/",
+   "deadline": "2026-11-03",
+   "start": "2027-06-21",
+   "end": "2027-06-24",
+   "location": "Porto, Portugal",
+   "source": "https://cgi.gustavopinto.org/"
+  },
+  {
+   "acronym": "TheWebConf",
+   "year": 2027,
+   "area": "CGI",
+   "group": "intl",
+   "csindex": false,
+   "name": "ACM Web Conference",
+   "url": "https://www2027.thewebconf.org/",
+   "deadline": "2026-10-25",
+   "start": "2027-05-10",
+   "end": "2027-05-14",
+   "location": "Dublin, Irlanda",
+   "target": true,
+   "aka": "WWW",
+   "source": "https://cgi.gustavopinto.org/"
+  },
+  {
+   "acronym": "SIGMOD",
+   "year": 2027,
+   "area": "CGI",
+   "group": "intl",
+   "csindex": false,
+   "name": "ACM SIGMOD International Conference on Management of Data",
+   "url": "https://2027.sigmodconf.hosting.acm.org",
+   "deadline": "2026-10-17",
+   "start": "2027-06-13",
+   "end": "2027-06-18",
+   "location": "Huntington Beach, EUA",
+   "deadline_label": "últ. ciclo",
+   "source": "https://cgi.gustavopinto.org/"
+  },
+  {
+   "acronym": "CHI",
+   "year": 2027,
+   "area": "CGI",
+   "group": "intl",
+   "csindex": false,
+   "name": "ACM CHI Conference on Human Factors in Computing Systems",
+   "url": "https://chi2027.acm.org",
+   "deadline": "2026-09-10",
+   "start": "2027-05-10",
+   "end": "2027-05-14",
+   "location": "Pittsburgh, EUA",
+   "target": true,
+   "source": "https://cgi.gustavopinto.org/"
+  },
+  {
+   "acronym": "WSDM",
+   "year": 2027,
+   "area": "CGI",
+   "group": "intl",
+   "csindex": false,
+   "name": "ACM International Conference on Web Search and Data Mining",
+   "url": "https://wsdm-conference.org/2027/",
+   "deadline": "2026-08-24",
+   "start": "2027-02-15",
+   "end": "2027-02-19",
+   "location": "Hong Kong",
+   "source": "https://cgi.gustavopinto.org/"
+  }
+ ]
+}

@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Deadlines · SE, PL e Educação</title>
+  <meta name="description" content="Prazos de submissão das principais conferências de Engenharia de Software, internacionais e brasileiras." />
+  <meta name="color-scheme" content="light" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='24' fill='%23F5D328'/><text x='50' y='70' font-size='58' font-weight='700' text-anchor='middle' fill='%23111' font-family='Arial,sans-serif'>D</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #ffffff; --ink: #111111; --soft: #4a4b52; --muted: #7a7b83; --line: #ebebeb;
+      --accent: #1f47d6; --sun: #f5d328;
+      --ok: #16743f;   --ok-bg: #e9f6ee;
+      --warn: #8a5a00; --warn-bg: #fdf3dc;
+      --bad: #9a2a2a;  --bad-bg: #f9ecec;
+      --tba: #6b6b6b;  --tba-bg: #f2f2f2;
+      --display: "Space Grotesk", "Inter", system-ui, sans-serif;
+      --sans: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--sans); font-size: 17px; line-height: 1.65; -webkit-font-smoothing: antialiased; }
+    a { color: inherit; text-decoration-color: #c8c8c8; text-underline-offset: 3px; }
+    a:hover { color: var(--accent); text-decoration-color: var(--accent); }
+    :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+    .wrap { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+    .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+    .topbar { position: sticky; top: 0; z-index: 50; background: rgba(255,255,255,.94); border-bottom: 1px solid var(--line); }
+    .topbar .wrap { display: flex; align-items: center; gap: 24px; height: 56px; }
+    .brand { font-family: var(--display); font-weight: 600; font-size: 15px; text-decoration: none; display: flex; align-items: center; gap: 10px; white-space: nowrap; }
+    .brand i { width: 10px; height: 10px; border-radius: 50%; background: var(--sun); }
+    .topbar nav { margin-left: auto; display: flex; gap: 22px; }
+    .topbar nav a, .topbar nav button { font: inherit; font-size: 14px; color: var(--soft); text-decoration: none; background: none; border: 0; padding: 0; cursor: pointer; }
+    .topbar nav a:hover, .topbar nav button:hover { color: var(--ink); }
+
+    .hero { padding: 72px 0 40px; }
+    .eyebrow { font-size: 13.5px; color: var(--muted); }
+    h1 { font-family: var(--display); font-weight: 600; font-size: clamp(36px, 5vw, 56px); line-height: 1.05; letter-spacing: -.03em; margin: 14px 0 18px; max-width: 18ch; }
+    .lead { font-size: clamp(17px, 1.8vw, 20px); line-height: 1.5; color: var(--soft); max-width: 60ch; margin: 0; }
+    .stats { display: flex; flex-wrap: wrap; gap: 16px 48px; margin-top: 40px; padding-top: 22px; border-top: 1px solid var(--line); }
+    .stats strong { display: block; font-family: var(--display); font-weight: 600; font-size: 22px; letter-spacing: -.01em; }
+    .stats span { font-size: 13.5px; color: var(--muted); }
+
+    section.block { padding: 8px 0 72px; }
+    .toolbar { display: flex; flex-wrap: wrap; gap: 14px 28px; align-items: center; margin: 8px 0 10px; }
+    .seg { display: inline-flex; gap: 18px; }
+    .seg button { font: inherit; font-size: 14px; background: none; color: var(--muted); border: 0; border-bottom: 2px solid transparent; padding: 4px 0; cursor: pointer; }
+    .seg button:hover { color: var(--ink); }
+    .seg button[aria-pressed="true"] { color: var(--ink); font-weight: 600; border-bottom-color: var(--ink); }
+    .sep { width: 1px; height: 20px; background: var(--line); }
+    .search { font: inherit; font-size: 14px; border: 1px solid var(--line); border-radius: 8px; padding: 6px 12px; width: 200px; }
+    .search:focus { border-color: var(--ink); outline: none; }
+    .check { font-size: 14px; color: var(--soft); display: inline-flex; gap: 6px; align-items: center; cursor: pointer; }
+    .spacer { flex: 1; }
+    .legend { display: flex; gap: 14px; font-size: 13px; color: var(--muted); flex-wrap: wrap; }
+    .legend span::before { content: ""; display: inline-block; width: 7px; height: 7px; border-radius: 50%; margin-right: 6px; vertical-align: 1px; }
+    .legend .l-ok::before { background: var(--ok); } .legend .l-warn::before { background: #d99a00; }
+    .legend .l-tba::before { background: #b5b5b5; } .legend .l-bad::before { background: var(--bad); }
+
+    .tablewrap { overflow-x: auto; }
+    table.confs { width: 100%; border-collapse: collapse; font-size: 15px; line-height: 1.45; }
+    table.confs th { text-align: left; font-size: 12px; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: .08em; padding: 12px 16px 10px 0; border-bottom: 1px solid var(--ink); white-space: nowrap; }
+    table.confs td { padding: 13px 16px 13px 0; border-bottom: 1px solid var(--line); vertical-align: top; color: var(--soft); }
+    table.confs td.ev { color: var(--ink); font-weight: 500; min-width: 240px; width: 46%; }
+    table.confs td.ev a { text-decoration: none; }
+    table.confs td.ev a:hover { text-decoration: underline; }
+    table.confs td.ev small { display: block; font-weight: 400; font-size: 13px; color: var(--muted); line-height: 1.35; margin-top: 2px; max-width: 46ch; }
+    table.confs td.dl { white-space: nowrap; font-variant-numeric: tabular-nums; }
+    table.confs td.dl small, table.confs td.where small { display: block; font-size: 12.5px; color: var(--muted); }
+    table.confs td.where { min-width: 150px; }
+    table.confs td.act { text-align: right; white-space: nowrap; }
+    table.confs td.act .icon { display: block; text-align: center; }
+    table.confs td.act .icon + .icon { margin: 6px 0 0; }
+    .tag { font-size: 11px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; padding: 1px 6px; border-radius: 4px; margin-left: 6px; vertical-align: 2px; background: #fff7cc; color: #6b5800; }
+    .tag.br { background: #e6f0ff; color: #1f47d6; }
+    .tag.area { background: #f1ecfb; color: #5b3aa6; }
+    .tag.area.cgi { background: #e9f6ee; color: #16743f; }
+    .left { margin-left: 6px; font-size: 12.5px; font-weight: 500; padding: 1px 8px; border-radius: 4px; background: var(--ok-bg); color: var(--ok); }
+    tr.soon .left { background: var(--warn-bg); color: var(--warn); }
+    tr.closed .left { background: var(--bad-bg); color: var(--bad); }
+    tr.closed td { color: var(--muted); }
+    tbody tr { position: relative; background: var(--bg); }
+    tr.fav td { background: #fffdf2; }
+    tr.flash td { animation: flash 1.6s ease-out; }
+    @keyframes flash { from { background: #fff1a8; } to { background: #fffdf2; } }
+    tr.closed td.ev { color: var(--soft); }
+    tr.tba td.dl .when { color: var(--muted); }
+    .dline { display: grid; grid-template-columns: 74px 92px auto; align-items: baseline; white-space: nowrap; }
+    .dline + .dline { margin-top: 3px; }
+    .dline .lbl { font-size: 11px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); overflow: hidden; text-overflow: ellipsis; }
+    .dline .left { margin-left: 0; justify-self: start; }
+    .dline.next .when { color: var(--ink); font-weight: 600; }
+    .dline.abs.next .lbl { color: var(--warn); }
+    .dline.tba .badge-tba { grid-column: 2 / 4; justify-self: start; }
+    td.dl small { margin-top: 4px; padding-left: 74px; }
+    a.sub { text-decoration: underline; text-decoration-style: dotted; text-decoration-color: #b8b8b8; text-underline-offset: 3px; }
+    a.sub:hover { color: var(--accent); text-decoration-style: solid; text-decoration-color: var(--accent); }
+    .tr-acts { display: flex; gap: 10px; margin-top: 1px; }
+    .tr-list li + li { margin-top: 4px; }
+    tr .dline.open .left { background: var(--ok-bg); color: var(--ok); }
+    tr .dline.soon .left { background: var(--warn-bg); color: var(--warn); }
+    tr .dline.closed .left { background: var(--bad-bg); color: var(--bad); }
+    tr .dline.closed .when { color: var(--muted); text-decoration: line-through; text-decoration-color: #c8c8c8; }
+    .tr-abs { font-size: 11.5px; font-weight: 600; padding: 0 6px; border-radius: 4px; background: #fdf3dc; color: var(--warn); }
+    .badge-tba { margin-right: 8px; font-size: 12.5px; font-weight: 500; padding: 1px 8px; border-radius: 4px; background: var(--tba-bg); color: var(--tba); }
+    .icon { font: inherit; font-size: 13px; color: var(--muted); background: none; border: 1px solid var(--line); border-radius: 6px; padding: 3px 8px; cursor: pointer; text-decoration: none; }
+    .icon:hover { color: var(--ink); border-color: var(--ink); }
+    .star { border: 0; font-size: 18px; line-height: 1; padding: 2px 4px; color: #c9c9c9; }
+    .star[aria-pressed="true"] { color: #e0b400; }
+    .star:hover { color: #e0b400; border: 0; }
+    .tracks { margin-top: 6px; font-weight: 400; }
+    .tr-toggle { font: inherit; font-size: 12.5px; color: var(--muted); background: none; border: 0; padding: 2px 0; cursor: pointer; }
+    .tr-toggle:hover { color: var(--ink); }
+    .tr-toggle.has-open { color: var(--ok); }
+    .tr-list { list-style: none; margin: 6px 0 2px; padding: 0 0 0 12px; border-left: 2px solid var(--line); font-size: 13.5px; }
+    .tr-list li { display: grid; grid-template-columns: minmax(100px, 1fr) 190px; align-items: baseline; gap: 0 12px; padding: 3px 0; color: var(--soft); }
+    .tr-list .tr-name { color: var(--ink); font-weight: 500; line-height: 1.35; }
+    .tr-list .tr-date { font-variant-numeric: tabular-nums; white-space: nowrap; }
+    .tr-list .tr-date > div + div { margin-top: 1px; }
+    .tr-list .left, .tr-list .badge-tba { font-size: 11.5px; padding: 0 6px; }
+    tr .tr-list li.open .left { background: var(--ok-bg); color: var(--ok); }
+    tr .tr-list li.soon .left { background: var(--warn-bg); color: var(--warn); }
+    tr .tr-list li.open, tr .tr-list li.soon { color: var(--soft); }
+    tr .tr-list li.closed .left { background: var(--bad-bg); color: var(--bad); }
+    .tr-list li.closed, .tr-list li.closed .tr-name { color: var(--muted); }
+    .tr-list .tr-cal { white-space: nowrap; font-size: 12px; color: var(--muted); text-decoration: none; }
+    .tr-list .tr-cal:hover { color: var(--accent); }
+    .empty { text-align: center; color: var(--muted); padding: 40px 0 !important; }
+
+    section.suggest { border-top: 1px solid var(--line); padding: 48px 0 64px; }
+    section.suggest h2 { font-family: var(--display); font-weight: 600; font-size: 26px; letter-spacing: -.02em; margin: 0 0 6px; }
+    section.suggest .prose { color: var(--soft); font-size: 15.5px; margin: 0 0 18px; }
+    .suggest-form { display: flex; flex-wrap: wrap; gap: 10px; max-width: 820px; }
+    .suggest-form input { font: inherit; font-size: 15px; border: 1px solid var(--line); border-radius: 8px; padding: 10px 14px; flex: 1 1 220px; }
+    .suggest-form input:focus { border-color: var(--ink); outline: none; }
+    .suggest-form button { font: inherit; font-size: 15px; font-weight: 500; background: var(--ink); color: #fff; border: 0; border-radius: 8px; padding: 10px 20px; cursor: pointer; }
+    .suggest-form button:hover { background: var(--accent); }
+    .suggest-form button:disabled { opacity: .5; cursor: default; }
+    .suggest-form .hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+    .suggest-status { font-size: 14px; color: var(--ok); margin: 10px 0 0; min-height: 1.4em; }
+    .suggest-status.err { color: var(--bad); }
+    .note { margin-top: 28px; font-size: 13.5px; color: var(--muted); max-width: 90ch; }
+    footer { border-top: 1px solid var(--line); padding: 28px 0 48px; font-size: 13.5px; color: var(--muted); }
+    footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; }
+    footer nav { display: flex; gap: 18px; }
+
+    @media (max-width: 720px) {
+      .hero { padding: 48px 0 28px; }
+      .sep { display: none; }
+      .search { width: 100%; }
+      table.confs td.where { display: none; }
+      table.confs th.where { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="./"><i></i>Deadlines</a>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <div class="eyebrow">Engenharia de Software · Linguagens de Programação · Educação em Computação · <span id="today"></span></div>
+      <h1>Prazos de submissão de conferências</h1>
+      <p class="lead">
+        As conferências de Engenharia de Software, Linguagens de Programação e Educação em Computação
+        listadas no <a href="https://csindex.com.br" target="_blank" rel="noopener">CSIndex</a>,
+        além de CAIN, AIware, ACM CAIS, ICFEM, CIbSE e dos eventos brasileiros SBES, SBLP, SBCARS, SAST, SBMF, SBSC, SBSI e CBIE, e as conferências apoiadas pelo
+        <a href="https://cgi.gustavopinto.org/" target="_blank" rel="noopener">programa do CGI.br</a>.
+        Prazos em AoE (<i>Anywhere on Earth</i>, UTC−12).
+      </p>
+      <div class="stats" aria-live="polite">
+        <div><strong id="st-next">—</strong><span id="st-next-label">próximo prazo</span></div>
+        <div><strong id="st-open">—</strong><span>prazos em aberto</span></div>
+        <div><strong id="st-30">—</strong><span>nos próximos 30 dias</span></div>
+        <div><strong id="st-tba">—</strong><span>a definir</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block">
+    <div class="wrap">
+      <div class="toolbar">
+        <div class="seg" role="group" aria-label="Filtrar por área" id="f-area">
+          <button type="button" data-v="all" aria-pressed="true">Todas as áreas</button>
+          <button type="button" data-v="SE" aria-pressed="false" title="Engenharia de Software">SE</button>
+          <button type="button" data-v="PL" aria-pressed="false" title="Linguagens de Programação">PL</button>
+          <button type="button" data-v="Edu" aria-pressed="false" title="Educação em Computação">Edu</button>
+          <button type="button" data-v="CGI" aria-pressed="false" title="Conferências apoiadas pelo programa do CGI.br">CGI</button>
+        </div>
+        <span class="sep"></span>
+        <div class="seg" role="group" aria-label="Filtrar por comunidade" id="f-group">
+          <button type="button" data-v="all" aria-pressed="true">Todas</button>
+          <button type="button" data-v="intl" aria-pressed="false">Internacionais</button>
+          <button type="button" data-v="br" aria-pressed="false">Brasileiras</button>
+          <button type="button" data-v="fav" aria-pressed="false">★ Favoritas</button>
+        </div>
+        <span class="sep"></span>
+        <div class="seg" role="group" aria-label="Filtrar por ano" id="f-year"></div>
+        <span class="sep"></span>
+        <label class="sr" for="q">Buscar</label>
+        <input class="search" id="q" type="search" placeholder="Buscar (ex.: ICSE, testes)" />
+        <label class="check"><input type="checkbox" id="hide-closed" /> ocultar encerrados</label>
+        <span class="spacer"></span>
+        <div class="legend" aria-hidden="true"><span class="l-ok">aberto</span><span class="l-warn">≤ 14 dias</span><span class="l-tba">a definir</span><span class="l-bad">encerrado</span></div>
+      </div>
+
+      <div class="tablewrap">
+        <table class="confs">
+          <thead><tr><th></th><th>Evento</th><th>Deadline</th><th class="where">Local e datas</th><th><span class="sr">Ações</span></th></tr></thead>
+          <tbody id="rows"><tr><td colspan="5" class="empty">Carregando…</td></tr></tbody>
+        </table>
+      </div>
+
+      <p class="note">
+        Os prazos são do <i>research track</i> (artigo completo). Quando a edição seguinte ainda não divulgou datas,
+        mostramos o prazo da edição anterior como referência, marcado como <span class="badge-tba">a definir</span>.
+        Confira sempre o site oficial antes de submeter. Dados atualizados em <span id="updated">—</span>.
+      </p>
+    </div>
+  </section>
+  <section class="block suggest" id="sugerir">
+    <div class="wrap">
+      <h2>Sugerir evento</h2>
+      <p class="prose">Falta alguma conferência? Indique o evento e o site; vamos passar a monitorar o deadline.</p>
+      <form id="suggest-form" class="suggest-form" autocomplete="off">
+        <label class="sr" for="sg-name">Nome ou sigla do evento</label>
+        <input id="sg-name" name="name" type="text" maxlength="120" required placeholder="Evento (ex.: ECOOP 2027)" />
+        <label class="sr" for="sg-url">Site do evento</label>
+        <input id="sg-url" name="url" type="url" maxlength="300" placeholder="https://… (opcional)" />
+        <!-- campo-isca para robôs: pessoas não veem -->
+        <input class="hp" name="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true" />
+        <button type="submit">Enviar</button>
+      </form>
+      <p id="suggest-status" class="suggest-status" role="status" aria-live="polite"></p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <nav>
+      <a href="https://conf.researchr.org" target="_blank" rel="noopener">researchr</a>
+      <a href="https://cbsoft.sbc.org.br" target="_blank" rel="noopener">CBSoft</a>
+      <a href="https://csindex.com.br" target="_blank" rel="noopener">CSIndex</a>
+    </nav>
+    <div>Favoritas ficam salvas neste navegador.</div>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var MONTHS = ['jan', 'fev', 'mar', 'abr', 'mai', 'jun', 'jul', 'ago', 'set', 'out', 'nov', 'dez'];
+  var DAY = 86400000;
+  var state = { area: 'all', group: 'all', year: 'all', q: '', hideClosed: false };
+  var AREAS = { SE: 'Engenharia de Software', PL: 'Linguagens de Programação', Edu: 'Educação em Computação', CGI: 'Conferências apoiadas pelo programa do CGI.br' };
+  var favs = {};
+  try { favs = JSON.parse(localStorage.getItem('se-deadlines-favs') || '{}'); } catch (e) {}
+  var events = [];
+  var expanded = {}; // trilhas abertas por evento (sobrevive aos re-renders)
+  function tracksOpen(e) { return (e.tracks || []).filter(function (t) { return t._st && (t._st.s === 'open' || t._st.s === 'soon'); }); }
+
+  function $(id) { return document.getElementById(id); }
+  function key(e) { return e.acronym + '-' + e.year; }
+  function norm(x) { return (x || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase(); }
+  // Fim do dia em AoE (UTC−12)
+  function aoe(ymd) { return Date.parse(ymd + 'T23:59:59-12:00'); }
+  function dmy(ymd) { var p = ymd.split('-'); return p[2] + '/' + p[1] + '/' + p[0]; }
+  function dm(ymd) { var p = ymd.split('-'); return +p[2] + ' ' + MONTHS[p[1] - 1]; }
+  function range(a, b) {
+    if (!a) return '';
+    if (!b || a === b) return dmy(a);
+    var pa = a.split('-'), pb = b.split('-');
+    if (pa[0] === pb[0] && pa[1] === pb[1]) return pa[2] + '–' + pb[2] + '/' + pa[1] + '/' + pa[0];
+    if (pa[0] === pb[0]) return pa[2] + '/' + pa[1] + '–' + pb[2] + '/' + pb[1] + '/' + pa[0];
+    return dmy(a) + '–' + dmy(b);
+  }
+  // Data clicável: leva direto ao sistema de submissão, se houver e o prazo não tiver passado
+  function dateEl(cls, text, url, dst) {
+    if (!url || dst.s === 'closed') return el('span', cls, text);
+    var a = el('a', cls + ' sub', text); a.href = url; a.target = '_blank'; a.rel = 'noopener';
+    a.title = 'Ir para o sistema de submissão';
+    return a;
+  }
+  function el(tag, cls, text) { var n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; }
+
+  function dateStatus(ymd, now) {
+    var ms = aoe(ymd) - now;
+    if (ms < 0) return { s: 'closed', days: -1 };
+    var d = Math.floor(ms / DAY);
+    return { s: d <= 14 ? 'soon' : 'open', days: d };
+  }
+  // Status do evento: conta a partir do próximo passo (o resumo, se ainda não passou; senão o artigo)
+  function status(e, now) {
+    if (!e.deadline) return { s: 'tba', days: Infinity };
+    if (e.cycles && e.cycles.length) {
+      // vários ciclos no mesmo registro: conta até o próximo ciclo ainda aberto
+      var cs = e.cycles.map(function (c) { return dateStatus(c.deadline, now); });
+      var i = cs.findIndex(function (c) { return c.s !== 'closed'; });
+      var cur = i < 0 ? cs[cs.length - 1] : cs[i];
+      return { s: cur.s, days: cur.days, next: e.cycles[i < 0 ? cs.length - 1 : i].deadline, cycles: cs, cycleIdx: i, paper: cur };
+    }
+    var paper = dateStatus(e.deadline, now);
+    var abs = e.abstract && e.abstract < e.deadline ? dateStatus(e.abstract, now) : null;
+    var useAbs = abs && abs.s !== 'closed' && paper.s !== 'closed';
+    var cur = useAbs ? abs : paper;
+    return { s: cur.s, days: cur.days, next: useAbs ? e.abstract : e.deadline, nextIsAbs: !!useAbs, paper: paper, abs: abs };
+  }
+  function leftText(st) {
+    if (st.s === 'closed') return 'encerrado';
+    if (st.days === 0) return 'último dia';
+    return 'faltam ' + st.days + (st.days === 1 ? ' dia' : ' dias');
+  }
+
+  function visible(e) {
+    if (state.group === 'fav' ? !favs[key(e)] : (state.group !== 'all' && e.group !== state.group)) return false;
+    if (state.area !== 'all' && e.area !== state.area) return false;
+    if (state.year !== 'all' && String(e.year) !== state.year) return false;
+    if (state.hideClosed && e._st.s === 'closed' && !tracksOpen(e).length) return false;
+    if (state.q) {
+      var hay = norm([e.acronym, e.aka, e.name, e.location, e.year, e.area].concat((e.tracks || []).map(function (t) { return t.track; })).join(' '));
+      if (norm(state.q).split(/\s+/).some(function (w) { return hay.indexOf(w) === -1; })) return false;
+    }
+    return true;
+  }
+
+  function nextTrack(e) {
+    var o = tracksOpen(e).map(function (t) { return t; }).sort(function (x, y) { return x._st.next < y._st.next ? -1 : 1; });
+    return o[0];
+  }
+  function viaTracks(e) { return state.hideClosed && e._st.s === 'closed' && !!nextTrack(e); }
+  function order(a, b) {
+    var rank = { soon: 0, open: 0, tba: 1, closed: 2 };
+    // a ordem não depende dos filtros: "ocultar encerrados" só remove linhas
+    var ra = rank[a._st.s], rb = rank[b._st.s];
+    if (ra !== rb) return ra - rb;
+    if (ra === 0) return a._st.next < b._st.next ? -1 : 1;
+    if (ra === 2) return a.deadline > b.deadline ? -1 : 1;
+    var pa = a.previous_deadline ? a.previous_deadline.slice(5) : '99', pb = b.previous_deadline ? b.previous_deadline.slice(5) : '99';
+    return pa < pb ? -1 : pa > pb ? 1 : a.acronym < b.acronym ? -1 : 1;
+  }
+  // Na listagem, favoritas vêm primeiro (mantendo a ordem por prazo dentro de cada grupo)
+  function favFirst(a, b) {
+    var fa = favs[key(a)] ? 0 : 1, fb = favs[key(b)] ? 0 : 1;
+    return fa - fb || order(a, b);
+  }
+
+  // Outras trilhas: ficam dentro da linha do evento principal, num painel que abre e fecha
+  function tracksBlock(e) {
+    var k = key(e), wrap = el('div', 'tracks');
+    var open = tracksOpen(e).length;
+    var btn = el('button', 'tr-toggle' + (open ? ' has-open' : ''));
+    btn.type = 'button';
+    btn.setAttribute('aria-expanded', String(!!expanded[k]));
+    var n = state.hideClosed ? open : e.tracks.length;
+    btn.textContent = (expanded[k] ? '− ' : '+ ') + n + (n === 1 ? ' trilha' : ' trilhas') +
+      (state.hideClosed ? ' em aberto' : open ? ' · ' + open + ' em aberto' : '');
+    var ul = el('ul', 'tr-list'); ul.hidden = !expanded[k];
+    btn.addEventListener('click', function () {
+      expanded[k] = !expanded[k];
+      ul.hidden = !expanded[k];
+      btn.setAttribute('aria-expanded', String(!!expanded[k]));
+      btn.textContent = (expanded[k] ? '− ' : '+ ') + btn.textContent.slice(2);
+    });
+    e.tracks.filter(function (t) { return !(state.hideClosed && t._st.s === 'closed'); }).sort(function (a, b) {
+      var ra = a._st.s === 'closed' ? 2 : a._st.s === 'tba' ? 1 : 0, rb = b._st.s === 'closed' ? 2 : b._st.s === 'tba' ? 1 : 0;
+      return ra - rb || ((a.deadline || '') < (b.deadline || '') ? -1 : 1);
+    }).forEach(function (t) {
+      var li = el('li', t._st.s);
+      var a = el('a', 'tr-name', t.track); a.href = t.url || e.url; a.target = '_blank'; a.rel = 'noopener';
+      li.appendChild(a);
+      var d = el('span', 'tr-date');
+      if (t.deadline) {
+        if (t._st.abs && t._st.abs.s !== 'closed') {
+          var ra = el('div');
+          var rb = dateEl('tr-abs', 'resumo ' + dm(t.abstract), t.submission_url, t._st.abs);
+          rb.title = 'Resumo obrigatório antes do artigo';
+          ra.appendChild(rb); ra.appendChild(el('span', 'left', leftText(t._st.abs)));
+          d.appendChild(ra);
+        }
+        var rp = el('div');
+        rp.appendChild(dateEl('tr-when', dmy(t.deadline), t.submission_url, t._st.paper));
+        rp.appendChild(el('span', 'left', leftText(t._st.paper)));
+        d.appendChild(rp);
+      } else d.appendChild(el('span', 'badge-tba', 'a definir'));
+      li.appendChild(d);
+      var acts = el('div', 'tr-acts');
+      d.appendChild(acts);
+      if (t.deadline && t._st.s !== 'closed') {
+        var g = el('a', 'tr-cal', '+ agenda'); g.title = 'Adicionar ao Google Calendar';
+        g.href = gcal(e, t); g.target = '_blank'; g.rel = 'noopener';
+        acts.appendChild(g);
+      }
+      ul.appendChild(li);
+    });
+    wrap.appendChild(btn); wrap.appendChild(ul);
+    return wrap;
+  }
+
+  function row(e) {
+    var tr = el('tr', e._st.s + (favs[key(e)] ? ' fav' : ''));
+    tr.dataset.key = key(e);
+    // favorito
+    var tdS = el('td');
+    var star = el('button', 'icon star', '★'); star.type = 'button';
+    star.setAttribute('aria-pressed', String(!!favs[key(e)]));
+    star.setAttribute('aria-label', 'Favoritar ' + e.acronym + ' ' + e.year);
+    star.addEventListener('click', function () {
+      if (favs[key(e)]) delete favs[key(e)]; else favs[key(e)] = 1;
+      try { localStorage.setItem('se-deadlines-favs', JSON.stringify(favs)); } catch (x) {}
+      var added = !!favs[key(e)];
+      render(true);
+      var moved = document.querySelector('tr[data-key="' + key(e) + '"]');
+      if (moved && added) {
+        moved.classList.add('flash');
+        setTimeout(function () { moved.classList.remove('flash'); }, 1600);
+        // leve scroll até o início da tabela, onde a favorita passou a ficar
+        var top = document.querySelector('table.confs').getBoundingClientRect().top + window.scrollY - 72;
+        window.scrollTo({ top: top, behavior: reduceMotion ? 'auto' : 'smooth' });
+      }
+      var st = moved && moved.querySelector('.star'); if (st) st.focus({ preventScroll: true });
+    });
+    tdS.appendChild(star); tr.appendChild(tdS);
+
+    // evento
+    var tdE = el('td', 'ev');
+    var a = el('a', null, e.acronym + ' ' + e.year);
+    a.href = e.url; a.target = '_blank'; a.rel = 'noopener';
+    tdE.appendChild(a);
+    if (e.area && e.area !== 'SE') { var ta = el('span', 'tag area' + (e.area === 'CGI' ? ' cgi' : ''), e.area); ta.title = AREAS[e.area]; tdE.appendChild(ta); }
+    if (e.group === 'br') tdE.appendChild(el('span', 'tag br', 'BR'));
+    if (e.target) { var tg = el('span', 'tag', 'alvo'); tg.title = 'Mais próxima do projeto CGI.br'; tdE.appendChild(tg); }
+    tdE.appendChild(el('small', null, e.name));
+    if (e.tracks && e.tracks.length && !(state.hideClosed && !tracksOpen(e).length)) tdE.appendChild(tracksBlock(e));
+    tr.appendChild(tdE);
+
+    // deadline
+    var tdD = el('td', 'dl');
+    var st = e._st;
+    function line(cls, lbl, ymd, dst, url) {
+      var d = el('div', 'dline ' + cls + ' ' + dst.s);
+      d.appendChild(el('span', 'lbl', lbl || ''));
+      d.appendChild(dateEl('when', dmy(ymd), url, dst));
+      d.appendChild(el('span', 'left', leftText(dst)));
+      tdD.appendChild(d);
+    }
+    if (viaTracks(e)) {
+      // research track encerrado: mostra só a próxima trilha aberta
+      var nt = nextTrack(e);
+      line('next', nt._st.nextIsAbs ? 'resumo' : 'trilha', nt._st.next, nt._st, nt.submission_url);
+      tdD.appendChild(el('small', null, nt.track + ' · research track encerrado'));
+    } else if (e.deadline) {
+      if (st.cycles) {
+        e.cycles.forEach(function (c, k) { line(k === st.cycleIdx ? 'next' : '', c.label, c.deadline, st.cycles[k], e.submission_url); });
+      } else {
+        // resumo obrigatório antes do artigo: linha própria, destacada enquanto for o próximo passo
+        if (st.abs) line('abs' + (st.nextIsAbs ? ' next' : ''), 'resumo', e.abstract, st.abs, e.submission_url);
+        line(st.abs && st.nextIsAbs ? '' : 'next', e.deadline_label || 'artigo', e.deadline, st.paper, e.submission_url);
+      }
+      // linha de apoio padronizada: só a notificação (do ciclo em andamento, se houver ciclos)
+      var notif = st.cycles ? e.cycles[st.cycleIdx < 0 ? e.cycles.length - 1 : st.cycleIdx].notification : e.notification;
+      if (notif) tdD.appendChild(el('small', null, 'notificação ' + dm(notif)));
+    } else {
+      var dt = el('div', 'dline tba');
+      dt.appendChild(el('span', 'lbl', ''));
+      dt.appendChild(el('span', 'badge-tba', 'a definir'));
+      tdD.appendChild(dt);
+      if (e.previous_deadline) tdD.appendChild(el('small', null, 'em ' + e.previous_deadline.slice(0, 4) + ': ' + dmy(e.previous_deadline)));
+    }
+    tr.appendChild(tdD);
+
+    // local
+    var tdW = el('td', 'where');
+    tdW.appendChild(document.createTextNode(e.location || 'local a anunciar'));
+    var r = range(e.start, e.end) || e.dates_text;
+    if (r) tdW.appendChild(el('small', null, r));
+    tr.appendChild(tdW);
+
+    // ações
+    var tdA = el('td', 'act');
+    if (viaTracks(e)) {
+      var ntr = nextTrack(e), bt = el('a', 'icon', '+ agenda');
+      bt.href = gcal(e, ntr, ntr._st.nextIsAbs); bt.target = '_blank'; bt.rel = 'noopener';
+      tdA.appendChild(bt);
+    } else if (e.deadline && e._st.s !== 'closed') {
+      if (e._st.nextIsAbs) {
+        var ba = el('a', 'icon', '+ resumo');
+        ba.href = gcal(e, null, true); ba.target = '_blank'; ba.rel = 'noopener';
+        ba.title = 'Adicionar o prazo do resumo ao Google Calendar';
+        tdA.appendChild(ba);
+      }
+      var b = el('a', 'icon', e._st.nextIsAbs ? '+ artigo' : '+ agenda');
+      b.href = gcal(e, null, false, e._st.cycles ? e._st.next : null); b.target = '_blank'; b.rel = 'noopener';
+      b.title = 'Adicionar o prazo do artigo ao Google Calendar';
+      tdA.appendChild(b);
+    }
+    tr.appendChild(tdA);
+    return tr;
+  }
+
+  var reduceMotion = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function render(animate) {
+    var now = Date.now();
+    events.forEach(function (e) {
+      e._st = status(e, now);
+      (e.tracks || []).forEach(function (t) { t._st = status(t, now); });
+    });
+    var list = events.filter(visible).sort(favFirst);
+    var tb = $('rows');
+    // FLIP: guarda a posição das linhas para animar a troca de lugar
+    var before = {};
+    if (animate && !reduceMotion) [].forEach.call(tb.children, function (r) { if (r.dataset.key) before[r.dataset.key] = r.getBoundingClientRect().top; });
+    tb.innerHTML = '';
+    if (!list.length) { var tr = el('tr'), td = el('td', 'empty', 'Nenhum evento com esses filtros.'); td.colSpan = 5; tr.appendChild(td); tb.appendChild(tr); }
+    list.forEach(function (e) { tb.appendChild(row(e)); });
+    [].forEach.call(tb.children, function (r) {
+      var y = before[r.dataset.key];
+      if (y === undefined) return;
+      var dy = y - r.getBoundingClientRect().top;
+      if (!dy) return;
+      r.style.transition = 'none'; r.style.transform = 'translateY(' + dy + 'px)';
+      r.getBoundingClientRect();
+      r.style.transition = 'transform .5s cubic-bezier(.2,.7,.2,1)'; r.style.transform = '';
+    });
+
+    var open = events.filter(function (e) { return e._st.s === 'open' || e._st.s === 'soon'; }).sort(function (a, b) { return a._st.next < b._st.next ? -1 : 1; });
+    $('st-open').textContent = open.length;
+    $('st-30').textContent = open.filter(function (e) { return e._st.days <= 30; }).length;
+    $('st-tba').textContent = events.filter(function (e) { return e._st.s === 'tba'; }).length;
+    if (open.length) {
+      $('st-next').textContent = open[0].acronym + ' ' + open[0].year;
+      $('st-next-label').textContent = 'próximo prazo' + (open[0]._st.nextIsAbs ? ' (resumo)' : '') + ' · ' + dmy(open[0]._st.next) + ' (' + leftText(open[0]._st) + ')';
+    }
+  }
+
+  // ---- Google Calendar: link de criação de evento (não precisa de login no site) ----
+  function utc(ms) { return new Date(ms).toISOString().replace(/[-:]/g, '').replace(/\.\d+/, ''); }
+  function gcal(e, t, isAbs, ymd) {
+    var src = t || e;
+    var end = aoe(ymd || (isAbs ? src.abstract : src.deadline)) + 1000; // 23:59 AoE = 11:59 UTC do dia seguinte
+    var title = (isAbs ? 'Resumo ' : 'Deadline ') + e.acronym + ' ' + e.year + (t ? ' · ' + t.track : '');
+    var details = e.name + (t ? ' – ' + t.track : '') + '\n\nPrazo: ' + dmy(ymd || (isAbs ? src.abstract : src.deadline)) + ' 23:59 AoE' +
+      (src.abstract ? '\nResumo: ' + dmy(src.abstract) : '') +
+      (!t && e.notification ? '\nNotificação: ' + dmy(e.notification) : '') + '\n\n' + ((t && t.url) || e.url);
+    return 'https://calendar.google.com/calendar/render?action=TEMPLATE' +
+      '&text=' + encodeURIComponent(title) +
+      '&dates=' + utc(end - 3600000) + '/' + utc(end) +
+      '&details=' + encodeURIComponent(details) +
+      (e.location ? '&location=' + encodeURIComponent(e.location) : '');
+  }
+
+  // ---- Filtros ----
+  function seg(id, prop) {
+    $(id).addEventListener('click', function (ev) {
+      var b = ev.target.closest('button'); if (!b) return;
+      state[prop] = b.dataset.v;
+      [].forEach.call($(id).children, function (x) { x.setAttribute('aria-pressed', String(x === b)); });
+      render();
+    });
+  }
+  seg('f-area', 'area'); seg('f-group', 'group'); seg('f-year', 'year');
+  $('q').addEventListener('input', function () { state.q = this.value.trim(); render(); });
+  $('hide-closed').addEventListener('change', function () { state.hideClosed = this.checked; render(); });
+
+  // ---- Sugestão de evento: o nginx repassa ao ntfy (o tópico não fica exposto aqui) ----
+  $('suggest-form').addEventListener('submit', function (ev) {
+    ev.preventDefault();
+    var f = this, st = $('suggest-status'), btn = f.querySelector('button');
+    var name = f.name.value.trim(), url = f.url.value.trim();
+    if (f.website.value) return; // robô
+    if (!name) return;
+    // já monitorado? compara a sigla (ou nome antigo) como palavra inteira no início do texto
+    var n = norm(name) + ' ';
+    var dup = events.filter(function (e) {
+      return [e.acronym, e.aka].some(function (x) { return x && n.indexOf(norm(x) + ' ') === 0; });
+    })[0];
+    if (dup) { st.className = 'suggest-status err'; st.textContent = dup.acronym + ' já está na lista.'; return; }
+    btn.disabled = true; st.className = 'suggest-status'; st.textContent = 'Enviando…';
+    var body = 'Evento: ' + name + (url ? '\nSite: ' + url : '') + '\nEnviado em: ' + new Date().toLocaleString('pt-BR');
+    fetch('api/suggest', { method: 'POST', headers: { 'Content-Type': 'text/plain' }, body: body })
+      .then(function (r) {
+        if (r.status === 429) throw new Error('muitas');
+        if (!r.ok) throw new Error(r.status);
+        f.reset(); st.textContent = 'Obrigado! Sugestão enviada.';
+      })
+      .catch(function (e) {
+        st.className = 'suggest-status err';
+        st.textContent = e.message === 'muitas' ? 'Muitas sugestões em pouco tempo. Tente de novo em um minuto.' : 'Não foi possível enviar agora. Tente de novo.';
+      })
+      .then(function () { btn.disabled = false; });
+  });
+
+  var t = new Date();
+  $('today').textContent = 'hoje, ' + t.getDate() + ' ' + MONTHS[t.getMonth()] + ' ' + t.getFullYear();
+
+  fetch('data/confs.json', { cache: 'no-cache' }).then(function (r) { return r.json(); }).then(function (j) {
+    events = j.events || [];
+    if (j.updated) $('updated').textContent = dmy(j.updated);
+    var years = Array.from(new Set(events.map(function (e) { return e.year; }))).sort();
+    var fy = $('f-year');
+    ['all'].concat(years).forEach(function (y, i) {
+      var b = el('button', null, y === 'all' ? 'Todos os anos' : String(y)); b.type = 'button';
+      b.dataset.v = String(y); b.setAttribute('aria-pressed', String(i === 0)); fy.appendChild(b);
+    });
+    render();
+    setInterval(render, 60 * 60 * 1000);
+  }).catch(function () {
+    $('rows').innerHTML = '<tr><td colspan="5" class="empty">Não foi possível carregar os dados.</td></tr>';
+  });
+})();
+</script>
+</body>
+</html>

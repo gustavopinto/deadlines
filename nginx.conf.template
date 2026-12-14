@@ -1,0 +1,50 @@
+# Limite de sugestões: 3 por minuto por IP (Railway repassa o IP real em X-Forwarded-For)
+limit_req_zone $binary_remote_addr zone=suggest:1m rate=3r/m;
+
+server {
+    listen       ${PORT};
+    server_name  _;
+
+    root   /usr/share/nginx/html;
+    index  index.html;
+
+    set_real_ip_from 0.0.0.0/0;
+    real_ip_header   X-Forwarded-For;
+    real_ip_recursive on;
+
+    # Health check para o Railway
+    location = /health {
+        access_log off;
+        add_header Content-Type text/plain;
+        return 200 "ok";
+    }
+
+    # Dados: sempre buscar a versão mais recente
+    location /data/ {
+        add_header Cache-Control "no-cache";
+    }
+
+    # Sugestão de novo evento -> push no ntfy.
+    # O tópico fica só no servidor (variáveis NTFY_URL e NTFY_TOPIC no Railway).
+    location = /api/suggest {
+        limit_except POST { deny all; }
+        limit_req zone=suggest burst=2 nodelay;
+        limit_req_status 429;
+        client_max_body_size 2k;
+        set $args "";   # descarta query string (o ntfy também aceita parâmetros por ela)
+
+        proxy_pass ${NTFY_URL}/${NTFY_TOPIC};
+        proxy_ssl_server_name on;
+        # não repassa cabeçalhos do visitante: o ntfy aceita cabeçalhos como Email/Attach/Click
+        proxy_pass_request_headers off;
+        proxy_set_header Host ${NTFY_HOST};
+        proxy_set_header Title "SE Deadlines: novo evento sugerido";
+        proxy_set_header Tags "calendar";
+        proxy_set_header Content-Type "text/plain; charset=utf-8";
+        proxy_hide_header Access-Control-Allow-Origin;
+    }
+
+    location / {
+        try_files $uri $uri/ $uri.html =404;
+    }
+}
