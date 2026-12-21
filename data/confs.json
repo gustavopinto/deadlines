@@ -79,6 +79,7 @@
     {
      "track": "Artifact Evaluation",
      "deadline": "2027-01-29",
+     "abstract": "2027-01-22",
      "url": "https://conf.researchr.org/track/icse-2027/icse-2027-artifact-evaluation",
      "submission_url": "https://icse2027-artifact.hotcrp.com/"
     }
@@ -494,6 +495,12 @@
      "abstract": "2027-05-03",
      "url": "https://cbsoft.sbc.org.br/2027/sbes/ideias-inovadoras/chamada",
      "submission_url": "https://jems3.sbc.org.br/sbes-iier2027"
+    },
+    {
+     "track": "Ferramentas",
+     "deadline": "2027-05-10",
+     "abstract": "2027-05-03",
+     "url": "https://cbsoft.sbc.org.br/2027/sbes/ferramentas/chamada"
     }
    ],
    "area": "SE"
@@ -505,12 +512,12 @@
    "csindex": false,
    "name": "31º Simpósio Brasileiro de Linguagens de Programação",
    "url": "https://cbsoft.sbc.org.br/2027/",
-   "deadline": null,
-   "previous_deadline": "2026-06-01",
+   "deadline": "2027-05-19",
+   "notification": "2027-07-07",
    "start": "2027-09-27",
    "end": "2027-10-01",
    "location": "Belo Horizonte, MG",
-   "source": "https://cbsoft.sbc.org.br/2026/pt/symposiums/sblp/call",
+   "source": "https://cbsoft.sbc.org.br/2027/sblp/chamada",
    "area": "PL"
   },
   {
@@ -525,7 +532,7 @@
    "start": "2027-09-27",
    "end": "2027-10-01",
    "location": "Belo Horizonte, MG",
-   "source": "https://cbsoft.sbc.org.br/2026/pt/symposiums/sbcars/call",
+   "source": "https://cbsoft.sbc.org.br/2027/sbcars/chamada",
    "area": "SE"
   },
   {
@@ -540,7 +547,7 @@
    "start": "2027-09-27",
    "end": "2027-10-01",
    "location": "Belo Horizonte, MG",
-   "source": "https://cbsoft.sbc.org.br/2026/pt/symposiums/sast/call",
+   "source": "https://cbsoft.sbc.org.br/2027/sast/chamada",
    "area": "SE"
   },
   {
@@ -683,7 +690,7 @@
      "track": "Industry Innovation",
      "deadline": "2027-03-19",
      "abstract": "2027-03-12",
-     "url": "https://conf.researchr.org/track/RE-2027/RE-2027-industry-innovation-track"
+     "url": "https://conf.researchr.org/track/RE-2027/RE-2027-industrial-innovation-track"
     },
     {
      "track": "RE@Next!",
@@ -1448,10 +1455,12 @@
    "name": "International Joint Conference on Artificial Intelligence",
    "url": "https://2027.ijcai.org/",
    "deadline": "2027-01-11",
+   "abstract": "2027-01-04",
+   "notification": "2027-04-21",
    "start": "2027-08-07",
    "end": "2027-08-13",
    "location": "Kyoto, Japão",
-   "source": "https://cgi.gustavopinto.org/"
+   "source": "https://2027.ijcai.org/ijcai-2027-call-for-papers-main-track/"
   },
   {
    "acronym": "SIGMOD",
@@ -1462,11 +1471,14 @@
    "name": "ACM SIGMOD International Conference on Management of Data",
    "url": "https://2028.sigmod.org/",
    "deadline": "2027-01-17",
+   "abstract": "2027-01-10",
+   "notification": "2027-04-25",
    "start": "2028-06-17",
    "end": "2028-06-23",
    "location": "Seul, Coreia do Sul",
    "deadline_label": "1º ciclo",
-   "source": "https://cgi.gustavopinto.org/"
+   "source": "https://2028.sigmod.org/calls/dates/",
+   "submission_url": "https://cmt3.research.microsoft.com/SIGMOD2028/"
   },
   {
    "acronym": "SIGIR",
@@ -1477,9 +1489,11 @@
    "name": "International ACM SIGIR Conference on Research and Development in Information Retrieval",
    "url": "https://sigir2027.org",
    "deadline": "2027-01-21",
+   "abstract": "2027-01-14",
+   "notification": "2027-04-05",
    "location": "San Jose, EUA",
    "dates_text": "julho de 2027",
-   "source": "https://cgi.gustavopinto.org/"
+   "source": "https://sigir2027.org/pages/submit-tracks.html"
   },
   {
    "acronym": "ICML",
@@ -1490,10 +1504,13 @@
    "name": "International Conference on Machine Learning",
    "url": "https://icml.cc/Conferences/2027",
    "deadline": "2027-01-22",
+   "abstract": "2027-01-14",
+   "notification": "2027-05-03",
    "start": "2027-07-31",
    "end": "2027-08-06",
    "location": "Rio de Janeiro, RJ",
-   "source": "https://cgi.gustavopinto.org/"
+   "source": "https://icml.cc/Conferences/2027/Dates",
+   "submission_url": "https://openreview.net/group?id=ICML.cc/2027/Conference"
   },
   {
    "acronym": "ICWE",
@@ -1504,11 +1521,12 @@
    "name": "International Conference on Web Engineering",
    "url": "https://icwe2027.webengineering.org/",
    "deadline": "2027-02-15",
+   "notification": "2027-04-05",
    "start": "2027-06-15",
    "end": "2027-06-18",
    "location": "Izola, Eslovênia",
    "abstract": "2027-02-08",
-   "source": "https://cgi.gustavopinto.org/"
+   "source": "https://icwe2027.webengineering.org/"
   },
   {
    "acronym": "Deep Learning Indaba",
@@ -1517,10 +1535,15 @@
    "group": "intl",
    "csindex": false,
    "name": "Deep Learning Indaba",
-   "url": "https://deeplearningindaba.com",
-   "deadline": null,
-   "previous_deadline": "2026-04-20",
-   "source": "https://cgi.gustavopinto.org/"
+   "url": "https://deeplearningindaba.com/2027/",
+   "deadline": "2026-12-28",
+   "abstract": "2026-12-20",
+   "notification": "2027-02-25",
+   "source": "https://deeplearningindaba.com/2027/call-for-papers/",
+   "start": "2027-07-11",
+   "end": "2027-07-16",
+   "location": "Joanesburgo, África do Sul",
+   "submission_url": "https://chairingtool.com/conferences/dli2027/main-track?role=author"
   },
   {
    "acronym": "ISWC",
