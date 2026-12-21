@@ -73,7 +73,7 @@ no navegador. A única parte de servidor é um repasse no nginx que envia sugest
 | Área | Fonte | Eventos |
 |---|---|---|
 | **SE** | [CSIndex `se-confs.csv`](https://github.com/aserg-ufmg/CSIndex/blob/master/data/se-confs.csv) | ICSE, FSE, ASE, ISSTA, MSR, ICSME, ESEM, MODELS, SANER, RE, VARIABILITY (antiga SPLC), ICPC, ICST, iFS (antiga FASE), ICSA |
-| **SE** | adicionados | CAIN, AIware, ACM CAIS, ICFEM, CIbSE; brasileiros: SBES, SBCARS, SAST, SBMF, SBSC, SBSI |
+| **SE** | adicionados | CAIN, AIware, ACM CAIS, ICFEM, CIbSE, WER; brasileiros: SBES, SBCARS, SAST, SBMF, SBSC, SBSI |
 | **PL** | [CSIndex `pl-confs.csv`](https://github.com/aserg-ufmg/CSIndex/blob/master/data/pl-confs.csv) | PLDI, POPL, OOPSLA, PPoPP, ICFP, ECOOP, CGO, GPCE, ESOP; brasileiro: SBLP |
 | **Edu** | [CSIndex `cse-confs.csv`](https://github.com/aserg-ufmg/CSIndex/blob/master/data/cse-confs.csv) | SIGCSE TS, ITiCSE, ICER; brasileiro: CBIE |
 | **CGI** | [cgi.gustavopinto.org](https://cgi.gustavopinto.org/) | IJCAI, SIGMOD, SIGIR, ICML, ICWE, Deep Learning Indaba, ISWC, NeurIPS, TheWebConf, CHI, KHIPU, FAccT, WSDM |
@@ -220,14 +220,14 @@ Evento ainda sem prazo:
 
 ```json
 {
-  "acronym": "SBES",
+  "acronym": "SBCARS",
   "year": 2027,
   "area": "SE",
   "group": "br",
-  "name": "41º Simpósio Brasileiro de Engenharia de Software",
+  "name": "21º Simpósio Brasileiro de Componentes, Arquiteturas e Reutilização de Software",
   "url": "https://cbsoft.sbc.org.br/2027/",
   "deadline": null,
-  "previous_deadline": "2026-05-04",
+  "previous_deadline": "2026-06-26",
   "start": "2027-09-27",
   "end": "2027-10-01",
   "location": "Belo Horizonte, MG"

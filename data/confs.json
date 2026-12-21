@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-21",
  "events": [
   {
    "acronym": "ICSE",
@@ -472,12 +472,30 @@
    "csindex": false,
    "name": "41º Simpósio Brasileiro de Engenharia de Software",
    "url": "https://cbsoft.sbc.org.br/2027/",
-   "deadline": null,
-   "previous_deadline": "2026-05-04",
+   "deadline": "2027-04-16",
+   "abstract": "2027-04-09",
+   "notification": "2027-06-24",
    "start": "2027-09-27",
    "end": "2027-10-01",
    "location": "Belo Horizonte, MG",
-   "source": "https://cbsoft.sbc.org.br/2026/pt/symposiums/sbes/pesquisa/call",
+   "submission_url": "https://jems3.sbc.org.br/sbes2027",
+   "source": "https://cbsoft.sbc.org.br/2027/sbes/pesquisa/chamada",
+   "tracks": [
+    {
+     "track": "Educação",
+     "deadline": "2027-05-11",
+     "abstract": "2027-05-04",
+     "url": "https://cbsoft.sbc.org.br/2027/sbes/educacao/chamada",
+     "submission_url": "https://jems3.sbc.org.br/sbes-education2027"
+    },
+    {
+     "track": "Ideias Inovadoras e Resultados Emergentes",
+     "deadline": "2027-05-10",
+     "abstract": "2027-05-03",
+     "url": "https://cbsoft.sbc.org.br/2027/sbes/ideias-inovadoras/chamada",
+     "submission_url": "https://jems3.sbc.org.br/sbes-iier2027"
+    }
+   ],
    "area": "SE"
   },
   {
@@ -896,6 +914,20 @@
      "url": "https://conf.researchr.org/track/cibse-2027/cibse-2027-posters-and-projects"
     }
    ],
+   "area": "SE"
+  },
+  {
+   "acronym": "WER",
+   "year": 2027,
+   "group": "intl",
+   "csindex": false,
+   "name": "30th Workshop on Requirements Engineering",
+   "url": "https://organizacaower.github.io/wer2027/",
+   "deadline": null,
+   "start": "2027-08-16",
+   "end": "2027-08-20",
+   "location": "Recife, PE",
+   "source": "https://organizacaower.github.io/wer2027/pt/index.html",
    "area": "SE"
   },
   {
