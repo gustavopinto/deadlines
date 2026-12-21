@@ -2,3 +2,10 @@
 .gitignore
 README.md
 .DS_Store
+.venv
+src
+tests
+pyproject.toml
+Makefile
+.pytest_cache
+.ruff_cache

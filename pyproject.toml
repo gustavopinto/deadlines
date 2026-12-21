@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "deadlines"
+version = "0.1.0"
+description = "Verifica se os prazos de data/confs.json continuam iguais aos dos sites oficiais"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []  # só a biblioteca padrão; o Chrome é usado, se existir, para páginas com JavaScript
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.6"]
+
+[project.scripts]
+deadlines-verificar = "deadlines.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 130
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
