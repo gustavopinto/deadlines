@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-23",
  "events": [
   {
    "acronym": "ICSE",
@@ -19,60 +19,70 @@
     {
      "track": "Industry (SEIP)",
      "deadline": "2026-10-23",
+     "notification": "2026-12-11",
      "url": "https://conf.researchr.org/track/icse-2027/icse-2027-seip",
      "submission_url": "https://icse2027-seip.hotcrp.com/"
     },
     {
      "track": "NIER",
      "deadline": "2026-10-23",
+     "notification": "2026-12-18",
      "url": "https://conf.researchr.org/track/icse-2027/icse-2027-new-ideas-and-emerging-results--nier-",
      "submission_url": "https://icse2027-nier.hotcrp.com/"
     },
     {
      "track": "SEET",
      "deadline": "2026-10-23",
+     "notification": "2026-12-18",
      "url": "https://conf.researchr.org/track/icse-2027/icse-2027-software-engineering-education-and-training--seet-",
      "submission_url": "https://icse2027-seet.hotcrp.com/"
     },
     {
      "track": "SE in Society (SEIS)",
      "deadline": "2026-10-23",
+     "notification": "2026-12-18",
      "url": "https://conf.researchr.org/track/icse-2027/icse-2027-seis",
      "submission_url": "https://icse2027-seis.hotcrp.com/"
     },
     {
      "track": "Demonstrations",
      "deadline": "2026-10-23",
+     "notification": "2026-12-11",
      "url": "https://conf.researchr.org/track/icse-2027/icse-2027-demonstrations",
      "submission_url": "https://icse27demos.hotcrp.com/"
     },
     {
      "track": "Journal-First",
      "deadline": "2026-10-30",
+     "notification": "2026-12-11",
      "url": "https://conf.researchr.org/track/icse-2027/icse-2027-journal-first-papers",
      "submission_url": "https://icse2027-jf.hotcrp.com/"
     },
     {
      "track": "Doctoral Symposium",
      "deadline": "2026-11-14",
+     "notification": "2026-12-05",
      "url": "https://conf.researchr.org/track/icse-2027/icse-2027-doctoral-symposium",
      "submission_url": "https://icse2027-ds.hotcrp.com/"
     },
     {
      "track": "ACM Student Research Competition",
      "deadline": "2026-11-13",
+     "notification": "2026-12-18",
      "url": "https://conf.researchr.org/track/icse-2027/icse-2027-src",
      "submission_url": "https://icse2027-src.hotcrp.com/"
     },
     {
      "track": "Industry Challenge",
      "deadline": "2026-11-13",
+     "notification": "2026-12-18",
      "url": "https://conf.researchr.org/track/icse-2027/icse-2027-industry-challenge",
      "submission_url": "https://icse2027-industry-challenge.hotcrp.com/"
     },
     {
      "track": "SE in the Global South (SEiGS)",
      "deadline": "2027-01-05",
+     "notification": "2027-01-19",
      "url": "https://conf.researchr.org/track/icse-2027/seigs-2027",
      "submission_url": "https://seigs27.hotcrp.com/"
     },
@@ -80,6 +90,7 @@
      "track": "Artifact Evaluation",
      "deadline": "2027-01-29",
      "abstract": "2027-01-22",
+     "notification": "2027-02-26",
      "url": "https://conf.researchr.org/track/icse-2027/icse-2027-artifact-evaluation",
      "submission_url": "https://icse2027-artifact.hotcrp.com/"
     }
@@ -120,42 +131,49 @@
     {
      "track": "Industry",
      "deadline": "2027-01-23",
+     "notification": "2027-03-20",
      "url": "https://conf.researchr.org/track/fse-2027/fse-2027-industry-papers",
      "submission_url": "https://fse2027-industry.hotcrp.com"
     },
     {
      "track": "Demonstrations",
      "deadline": "2027-01-26",
+     "notification": "2027-03-17",
      "url": "https://conf.researchr.org/track/fse-2027/fse-2027-demonstrations",
      "submission_url": "https://fse2027-demo.hotcrp.com"
     },
     {
      "track": "SE Education",
      "deadline": "2027-01-29",
+     "notification": "2027-03-26",
      "url": "https://conf.researchr.org/track/fse-2027/fse-2027-software-engineering-education",
      "submission_url": "https://fse2027-seet.hotcrp.com/"
     },
     {
      "track": "Doctoral Symposium",
      "deadline": "2027-02-11",
+     "notification": "2027-03-11",
      "url": "https://conf.researchr.org/track/fse-2027/fse-2027-doctoral-symposium",
      "submission_url": "https://fse27-ds.hotcrp.com/"
     },
     {
      "track": "Ideas, Visions and Reflections (IVR)",
      "deadline": "2027-02-12",
+     "notification": "2027-03-31",
      "url": "https://conf.researchr.org/track/fse-2027/fse-2027-ideas-visions-and-reflections",
      "submission_url": "https://fse2027-ivr.hotcrp.com/"
     },
     {
      "track": "Journal-First",
      "deadline": "2027-02-25",
+     "notification": "2027-03-25",
      "url": "https://conf.researchr.org/track/fse-2027/fse-2027-journal-first",
      "submission_url": "https://fse27-jf.hotcrp.com/"
     },
     {
      "track": "Posters",
      "deadline": "2027-02-26",
+     "notification": "2027-03-19",
      "url": "https://conf.researchr.org/track/fse-2027/fse-2027-posters",
      "submission_url": "https://fse2027-posters.hotcrp.com/"
     }
@@ -216,6 +234,7 @@
      "track": "Data and Tool Showcase",
      "deadline": "2026-11-10",
      "abstract": "2026-11-05",
+     "notification": "2027-01-05",
      "url": "https://conf.researchr.org/track/icse-2027/msr-2027-data-and-tool-showcase-track",
      "submission_url": "https://msr2027-data-tool.hotcrp.com/"
     },
@@ -223,12 +242,14 @@
      "track": "Registered Reports",
      "deadline": "2026-11-20",
      "abstract": "2026-11-13",
+     "notification": "2027-02-04",
      "url": "https://conf.researchr.org/track/icse-2027/msr-2027-registered-reports",
      "submission_url": "https://msr2027-registered-reports.hotcrp.com"
     },
     {
      "track": "Industry",
      "deadline": "2026-12-18",
+     "notification": "2027-01-11",
      "url": "https://conf.researchr.org/track/icse-2027/msr-2027-industry-track",
      "submission_url": "https://msr2027-industry.hotcrp.com/"
     },
@@ -236,6 +257,7 @@
      "track": "Mining Challenge",
      "deadline": "2026-12-23",
      "abstract": "2026-12-18",
+     "notification": "2027-01-19",
      "url": "https://conf.researchr.org/track/icse-2027/msr-2027-mining-challenge",
      "submission_url": "https://msr2027-challenge.hotcrp.com/"
     }
@@ -261,12 +283,14 @@
     {
      "track": "Registered Reports",
      "deadline": "2027-04-28",
+     "notification": "2027-06-15",
      "url": "https://conf.researchr.org/track/icsme-2027/icsme-2027-registered-reports",
      "submission_url": "https://easychair.org/my/conference?conf=icsme2027rr"
     },
     {
      "track": "Posters",
      "deadline": "2027-05-31",
+     "notification": "2027-06-21",
      "url": "https://conf.researchr.org/track/icsme-2027/icsme-2027-posters"
     },
     {
@@ -320,6 +344,7 @@
      "track": "Software Architecture in Practice (Industry)",
      "deadline": "2026-11-04",
      "abstract": "2026-10-30",
+     "notification": "2026-12-15",
      "url": "https://conf.researchr.org/track/icsa-2027/icsa-2027-software-architecture-in-practice-track",
      "submission_url": "https://easychair.org/conferences/?conf=icsa2027"
     },
@@ -327,35 +352,41 @@
      "track": "New and Emerging Ideas",
      "deadline": "2026-12-20",
      "abstract": "2026-12-16",
+     "notification": "2027-01-19",
      "url": "https://conf.researchr.org/track/icsa-2027/icsa-2027-new-and-emerging-ideas",
      "submission_url": "https://easychair.org/conferences/?conf=icsa2027"
     },
     {
      "track": "Posters",
      "deadline": "2026-12-20",
+     "notification": "2027-01-19",
      "url": "https://conf.researchr.org/track/icsa-2027/icsa-2027-poster-track",
      "submission_url": "https://easychair.org/conferences/?conf=icsa2027"
     },
     {
      "track": "Artifact Evaluation",
      "deadline": "2026-12-20",
+     "notification": "2027-01-19",
      "url": "https://conf.researchr.org/track/icsa-2027/icsa-artifacts-evaluation-2027"
     },
     {
      "track": "Software Architecture Showcase",
      "deadline": "2026-12-20",
+     "notification": "2027-01-19",
      "url": "https://conf.researchr.org/track/icsa-2027/icsa-2027-software-architecture-showcase",
      "submission_url": "https://easychair.org/conferences/?conf=icsa2027"
     },
     {
      "track": "Journal First",
      "deadline": "2026-12-20",
+     "notification": "2027-01-19",
      "url": "https://conf.researchr.org/track/icsa-2027/icsa-2027-journal-first",
      "submission_url": "https://easychair.org/conferences/?conf=icsa2027"
     },
     {
      "track": "Early Career",
      "deadline": "2027-01-15",
+     "notification": "2027-02-08",
      "url": "https://conf.researchr.org/track/icsa-2027/icsa-2027-early-career-track",
      "submission_url": "https://easychair.org/conferences/?conf=icsa2027"
     }
@@ -402,24 +433,28 @@
     {
      "track": "Industry",
      "deadline": "2026-11-06",
+     "notification": "2027-01-11",
      "url": "https://conf.researchr.org/track/cain-2027/cain-2027-industry-track",
      "submission_url": "https://icse2027-cain-industry.hotcrp.com/"
     },
     {
      "track": "Doctoral Symposium",
      "deadline": "2026-11-06",
+     "notification": "2027-01-11",
      "url": "https://conf.researchr.org/track/cain-2027/cain-2027-doctoral-symposium",
      "submission_url": "https://icse2027-cain-doctoral.hotcrp.com/"
     },
     {
      "track": "Posters and Demos",
      "deadline": "2026-11-06",
+     "notification": "2027-01-11",
      "url": "https://conf.researchr.org/track/cain-2027/cain-2027-call-for-posters",
      "submission_url": "https://icse2027-cain-poster-and-demo.hotcrp.com/"
     },
     {
      "track": "Journal-First",
      "deadline": "2027-01-11",
+     "notification": "2027-01-25",
      "url": "https://conf.researchr.org/track/cain-2027/cain-2027-journal-first",
      "submission_url": "https://icse2027-cain-journal-first.hotcrp.com/"
     }
@@ -486,6 +521,7 @@
      "track": "Educação",
      "deadline": "2027-05-11",
      "abstract": "2027-05-04",
+     "notification": "2027-07-07",
      "url": "https://cbsoft.sbc.org.br/2027/sbes/educacao/chamada",
      "submission_url": "https://jems3.sbc.org.br/sbes-education2027"
     },
@@ -493,6 +529,7 @@
      "track": "Ideias Inovadoras e Resultados Emergentes",
      "deadline": "2027-05-10",
      "abstract": "2027-05-03",
+     "notification": "2027-06-21",
      "url": "https://cbsoft.sbc.org.br/2027/sbes/ideias-inovadoras/chamada",
      "submission_url": "https://jems3.sbc.org.br/sbes-iier2027"
     },
@@ -500,6 +537,7 @@
      "track": "Ferramentas",
      "deadline": "2027-05-10",
      "abstract": "2027-05-03",
+     "notification": "2027-06-21",
      "url": "https://cbsoft.sbc.org.br/2027/sbes/ferramentas/chamada"
     }
    ],
@@ -610,6 +648,7 @@
      "track": "ERA (Early Research Achievement)",
      "deadline": "2026-10-23",
      "abstract": "2026-10-19",
+     "notification": "2026-12-08",
      "url": "https://conf.researchr.org/track/saner-2027/saner-2027-early-research-achievement-era--track",
      "submission_url": "https://easychair.org/conferences/?conf=saner27tracks"
     },
@@ -617,6 +656,7 @@
      "track": "Short Papers and Posters",
      "deadline": "2026-10-23",
      "abstract": "2026-10-19",
+     "notification": "2026-12-08",
      "url": "https://conf.researchr.org/track/saner-2027/saner-2027-short-papers-and-posters-track",
      "submission_url": "https://easychair.org/conferences/?conf=saner27tracks"
     },
@@ -624,6 +664,7 @@
      "track": "Tool Demos",
      "deadline": "2026-10-23",
      "abstract": "2026-10-19",
+     "notification": "2026-12-08",
      "url": "https://conf.researchr.org/track/saner-2027/saner-2027-tool-demo-track",
      "submission_url": "https://easychair.org/conferences/?conf=saner27tracks"
     },
@@ -631,6 +672,7 @@
      "track": "Industry",
      "deadline": "2026-10-23",
      "abstract": "2026-10-19",
+     "notification": "2026-12-08",
      "url": "https://conf.researchr.org/track/saner-2027/saner-2027-industrial-track",
      "submission_url": "https://easychair.org/conferences/?conf=saner27tracks"
     },
@@ -638,6 +680,7 @@
      "track": "RENE (Reproducibility Studies and Negative Results)",
      "deadline": "2026-10-23",
      "abstract": "2026-10-19",
+     "notification": "2026-12-08",
      "url": "https://conf.researchr.org/track/saner-2027/saner-2027-reproducibility-studies-and-negative-results-rene-track",
      "submission_url": "https://easychair.org/conferences/?conf=saner27tracks"
     },
@@ -645,6 +688,7 @@
      "track": "Agentic AI4SE",
      "deadline": "2026-10-23",
      "abstract": "2026-10-19",
+     "notification": "2026-12-08",
      "url": "https://conf.researchr.org/track/saner-2027/saner-2027-agentic-ai4se-track",
      "submission_url": "https://easychair.org/conferences/?conf=saner27tracks"
     },
@@ -652,18 +696,21 @@
      "track": "Registered Reports",
      "deadline": "2026-11-06",
      "abstract": "2026-10-30",
+     "notification": "2026-12-24",
      "url": "https://conf.researchr.org/track/saner-2027/saner-2027-registered-report-track",
      "submission_url": "https://easychair.org/conferences/?conf=saner27tracks"
     },
     {
      "track": "Journal First",
      "deadline": "2026-12-08",
+     "notification": "2026-12-22",
      "url": "https://conf.researchr.org/track/saner-2027/saner-2027-journal-first-track",
      "submission_url": "https://easychair.org/conferences/?conf=saner27tracks"
     },
     {
      "track": "Doctoral Symposium",
      "deadline": "2026-12-18",
+     "notification": "2027-01-18",
      "url": "https://conf.researchr.org/track/saner-2027/saner-2027-doctoral-symposium-track",
      "submission_url": "https://easychair.org/conferences/?conf=saner27tracks"
     }
@@ -690,41 +737,48 @@
      "track": "Industry Innovation",
      "deadline": "2027-03-19",
      "abstract": "2027-03-12",
+     "notification": "2027-05-24",
      "url": "https://conf.researchr.org/track/RE-2027/RE-2027-industrial-innovation-track"
     },
     {
      "track": "RE@Next!",
      "deadline": "2027-03-19",
      "abstract": "2027-03-12",
+     "notification": "2027-05-24",
      "url": "https://conf.researchr.org/track/RE-2027/RE-2027-re-next",
      "submission_url": "https://easychair.org/conferences/?conf=re27"
     },
     {
      "track": "Journal-First",
      "deadline": "2027-04-19",
+     "notification": "2027-05-17",
      "url": "https://conf.researchr.org/track/RE-2027/RE-2027-journal-first",
      "submission_url": "https://easychair.org/conferences/?conf=re27"
     },
     {
      "track": "Doctoral Symposium",
      "deadline": "2027-06-03",
+     "notification": "2027-06-15",
      "url": "https://conf.researchr.org/track/RE-2027/RE-2027-doctoral-symposium"
     },
     {
      "track": "Posters and Tool Demos",
      "deadline": "2027-06-03",
+     "notification": "2027-06-21",
      "url": "https://conf.researchr.org/track/RE-2027/RE-2027-posters-and-tool-demos",
      "submission_url": "https://easychair.org/conferences/?conf=re27"
     },
     {
      "track": "Artifacts",
      "deadline": "2027-06-07",
+     "notification": "2027-06-28",
      "url": "https://conf.researchr.org/track/RE-2027/RE-2027-artifacts",
      "submission_url": "https://easychair.org/conferences/?conf=re27"
     },
     {
      "track": "RE Open Dataset",
      "deadline": "2027-06-07",
+     "notification": "2027-06-28",
      "url": "https://conf.researchr.org/track/RE-2027/RE-2027-re-open-dataset-track",
      "submission_url": "https://easychair.org/conferences/?conf=re27"
     }
@@ -780,12 +834,14 @@
      "track": "ERA",
      "deadline": "2026-11-26",
      "abstract": "2026-11-19",
+     "notification": "2027-01-14",
      "url": "https://conf.researchr.org/track/icpc-2027/icpc-2027-early-research-achievements--era-",
      "submission_url": "https://icpc27-era.hotcrp.com/"
     },
     {
      "track": "Tool Demos",
      "deadline": "2026-11-26",
+     "notification": "2027-01-14",
      "url": "https://conf.researchr.org/track/icpc-2027/icpc-2027-tool-demonstration",
      "submission_url": "https://icpc2027-td.hotcrp.com"
     },
@@ -793,6 +849,7 @@
      "track": "RENE",
      "deadline": "2026-12-18",
      "abstract": "2026-12-11",
+     "notification": "2027-01-14",
      "url": "https://conf.researchr.org/track/icpc-2027/icpc-2027-replications-and-negative-results--rene-",
      "submission_url": "https://icpc2027-rene.hotcrp.com"
     },
@@ -823,18 +880,21 @@
     {
      "track": "Education",
      "deadline": "2027-01-13",
+     "notification": "2027-02-19",
      "url": "https://conf.researchr.org/track/icst-2027/icst-2027-education",
      "submission_url": "https://easychair.org/conferences/?conf=icst2027"
     },
     {
      "track": "NIER",
      "deadline": "2027-01-13",
+     "notification": "2027-02-19",
      "url": "https://conf.researchr.org/track/icst-2027/icst-2027-nier",
      "submission_url": "https://easychair.org/conferences/?conf=icst2027"
     },
     {
      "track": "Challenge Competition (participants)",
      "deadline": "2027-01-15",
+     "notification": "2027-02-15",
      "url": "https://conf.researchr.org/track/icst-2027/icst-2027-challenge-competition-track"
     },
     {
@@ -845,6 +905,7 @@
     {
      "track": "Industry",
      "deadline": "2027-01-21",
+     "notification": "2027-03-04",
      "url": "https://conf.researchr.org/track/icst-2027/icst-2027-industry",
      "submission_url": "https://icst2027-industry.hotcrp.com/"
     },
@@ -852,33 +913,39 @@
      "track": "Registered Reports",
      "deadline": "2027-02-04",
      "abstract": "2027-01-28",
+     "notification": "2027-03-11",
      "url": "https://conf.researchr.org/track/icst-2027/icst-2027-registered-reports",
      "submission_url": "https://easychair.org/my/conference?conf=icst2027"
     },
     {
      "track": "Future of Software Testing",
      "deadline": "2027-02-12",
+     "notification": "2027-03-04",
      "url": "https://conf.researchr.org/track/icst-2027/icst-2027-future-of-software-testing"
     },
     {
      "track": "Testing Tools and Data Showcase",
      "deadline": "2027-02-12",
+     "notification": "2027-03-02",
      "url": "https://conf.researchr.org/track/icst-2027/icst-2027-testing-tools-and-data-showcase"
     },
     {
      "track": "Journal-First",
      "deadline": "2027-03-05",
+     "notification": "2027-03-25",
      "url": "https://conf.researchr.org/track/icst-2027/icst-2027-journal-first-papers",
      "submission_url": "https://easychair.org/conferences/?conf=icst2027"
     },
     {
      "track": "Posters",
      "deadline": "2027-03-06",
+     "notification": "2027-03-30",
      "url": "https://conf.researchr.org/track/icst-2027/icst-2027-posters"
     },
     {
      "track": "Doctoral Symposium",
      "deadline": "2027-03-19",
+     "notification": "2027-04-02",
      "url": "https://conf.researchr.org/track/icst-2027/icst-2027-doctoral-symposium",
      "submission_url": "https://easychair.org/conferences/?conf=icst2027"
     }
@@ -905,12 +972,14 @@
     {
      "track": "Journal First",
      "deadline": "2027-02-01",
+     "notification": "2027-03-15",
      "url": "https://conf.researchr.org/track/cibse-2027/cibse-2027-journal-first",
      "submission_url": "https://easychair.org/conferences/?conf=cibse2027"
     },
     {
      "track": "Doctoral Symposium",
      "deadline": "2027-02-01",
+     "notification": "2027-03-15",
      "url": "https://conf.researchr.org/track/cibse-2027/cibse-2027-doctoral-symposium",
      "submission_url": "https://easychair.org/conferences/?conf=cibse2027"
     },
@@ -918,6 +987,7 @@
      "track": "Posters and Projects",
      "deadline": "2027-02-18",
      "abstract": "2027-01-11",
+     "notification": "2027-03-08",
      "url": "https://conf.researchr.org/track/cibse-2027/cibse-2027-posters-and-projects"
     }
    ],
@@ -930,11 +1000,47 @@
    "csindex": false,
    "name": "30th Workshop on Requirements Engineering",
    "url": "https://organizacaower.github.io/wer2027/",
-   "deadline": null,
+   "deadline": "2027-03-15",
+   "abstract": "2027-03-08",
+   "notification": "2027-05-14",
    "start": "2027-08-16",
    "end": "2027-08-20",
    "location": "Recife, PE",
-   "source": "https://organizacaower.github.io/wer2027/pt/index.html",
+   "submission_url": "https://easychair.org/conferences/?conf=wer2027",
+   "source": "https://organizacaower.github.io/wer2027/pt/track-regular.html",
+   "tracks": [
+    {
+     "track": "Industry",
+     "deadline": "2027-03-15",
+     "abstract": "2027-03-08",
+     "notification": "2027-05-14",
+     "url": "https://organizacaower.github.io/wer2027/pt/track-industry.html",
+     "submission_url": "https://easychair.org/conferences/?conf=wer2027"
+    },
+    {
+     "track": "Masters and Doctoral",
+     "deadline": "2027-03-15",
+     "abstract": "2027-03-08",
+     "notification": "2027-05-14",
+     "url": "https://organizacaower.github.io/wer2027/pt/track-masters-doctoral.html",
+     "submission_url": "https://easychair.org/conferences/?conf=wer2027"
+    },
+    {
+     "track": "Tool Demos",
+     "deadline": null,
+     "url": "https://organizacaower.github.io/wer2027/pt/track-requirements-tools.html"
+    },
+    {
+     "track": "Journal First",
+     "deadline": null,
+     "url": "https://organizacaower.github.io/wer2027/pt/track-journal-first.html"
+    },
+    {
+     "track": "Student Posters",
+     "deadline": null,
+     "url": "https://organizacaower.github.io/wer2027/pt/track-students.html"
+    }
+   ],
    "area": "SE"
   },
   {
@@ -1000,6 +1106,7 @@
     {
      "track": "Student Research Competition",
      "deadline": "2026-10-12",
+     "notification": "2026-11-25",
      "url": "https://popl27.sigplan.org/track/POPL-2027-student-research-competition",
      "submission_url": "https://popl27src.hotcrp.com/"
     }
@@ -1036,11 +1143,13 @@
     {
      "track": "Artifact Evaluation (1º ciclo)",
      "deadline": "2027-01-26",
+     "notification": "2027-03-09",
      "url": "https://2027.splashcon.org/track/splash-2027-artifact-evaluation"
     },
     {
      "track": "Artifact Evaluation (2º ciclo)",
      "deadline": "2027-08-03",
+     "notification": "2027-09-15",
      "url": "https://2027.splashcon.org/track/splash-2027-artifact-evaluation"
     }
    ],
@@ -1116,12 +1225,14 @@
     {
      "track": "Artifact Evaluation (1º ciclo)",
      "deadline": "2027-02-05",
+     "notification": "2027-03-09",
      "url": "https://2027.ecoop.org/track/ecoop-2027-artifact-evaluation",
      "submission_url": "https://ecoop27aec.hotcrp.com"
     },
     {
      "track": "Artifact Evaluation (2º ciclo)",
      "deadline": "2027-04-15",
+     "notification": "2027-05-10",
      "url": "https://2027.ecoop.org/track/ecoop-2027-artifact-evaluation",
      "submission_url": "https://ecoop27aec.hotcrp.com"
     }
@@ -1158,18 +1269,21 @@
     {
      "track": "Artifact Evaluation (1º ciclo)",
      "deadline": "2026-09-01",
+     "notification": "2026-10-18",
      "url": "https://2027.cgo.org/track/cgo-2027-artifact-evaluation",
      "submission_url": "https://cgo27ae.hotcrp.com/"
     },
     {
      "track": "Artifact Evaluation (2º ciclo)",
      "deadline": "2026-11-16",
+     "notification": "2026-12-18",
      "url": "https://2027.cgo.org/track/cgo-2027-artifact-evaluation",
      "submission_url": "https://cgo27ae.hotcrp.com/"
     },
     {
      "track": "Student Research Competition",
      "deadline": "2027-01-15",
+     "notification": "2027-02-05",
      "url": "https://2027.cgo.org/track/cgo-2027-student-research-competition",
      "submission_url": "https://cgo27src.hotcrp.com"
     }
@@ -1328,30 +1442,35 @@
     {
      "track": "Working Group proposals",
      "deadline": "2027-01-11",
+     "notification": "2027-01-22",
      "url": "https://iticse.acm.org/2027/call-for-working-groups/",
      "submission_url": "https://easychair.org/conferences/?conf=iticse2027"
     },
     {
      "track": "Panels",
      "deadline": "2027-03-15",
+     "notification": "2027-04-12",
      "url": "https://iticse.acm.org/2027/call-for-panels/",
      "submission_url": "https://easychair.org/conferences/?conf=iticse2027"
     },
     {
      "track": "Posters",
      "deadline": "2027-03-15",
+     "notification": "2027-04-12",
      "url": "https://iticse.acm.org/2027/call-for-posters/",
      "submission_url": "https://easychair.org/conferences/?conf=iticse2027"
     },
     {
      "track": "Tips, Techniques & Courseware",
      "deadline": "2027-03-15",
+     "notification": "2027-04-12",
      "url": "https://iticse.acm.org/2027/call-for-tips-techniques-and-courseware/",
      "submission_url": "https://easychair.org/conferences/?conf=iticse2027"
     },
     {
      "track": "Doctoral Consortium",
      "deadline": "2027-03-15",
+     "notification": "2027-04-12",
      "url": "https://iticse.acm.org/2027/doctoral-consortium/",
      "submission_url": "https://easychair.org/conferences/?conf=iticse2027"
     }
@@ -1408,18 +1527,21 @@
     {
      "track": "Novas Ideias e Resultados Emergentes",
      "deadline": "2027-01-29",
+     "notification": "2027-02-26",
      "url": "https://sbsi.sbc.org.br/2027/chamadas/chamada-nire",
      "submission_url": "https://jems3.sbc.org.br/events/695"
     },
     {
      "track": "Indústria e Inovação",
      "deadline": "2027-01-29",
+     "notification": "2027-02-26",
      "url": "https://sbsi.sbc.org.br/2027/chamadas/chamada-industria-inovacao",
      "submission_url": "https://jems3.sbc.org.br/sbsi-tii2027"
     },
     {
      "track": "Concurso de Teses, Dissertações e TCCs",
      "deadline": "2027-01-29",
+     "notification": "2027-03-29",
      "url": "https://sbsi.sbc.org.br/2027/chamadas/chamada-ctdg",
      "submission_url": "https://jems3.sbc.org.br/ctdg-si2027"
     },

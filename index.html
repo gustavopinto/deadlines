@@ -105,6 +105,7 @@
     tr .dline.soon .left { background: var(--warn-bg); color: var(--warn); }
     tr .dline.closed .left { background: var(--bad-bg); color: var(--bad); }
     tr .dline.closed .when { color: var(--muted); text-decoration: line-through; text-decoration-color: #c8c8c8; }
+    .tr-notif { font-size: 11.5px; color: var(--muted); }
     .tr-abs { font-size: 11.5px; font-weight: 600; padding: 0 6px; border-radius: 4px; background: #fdf3dc; color: var(--warn); }
     .badge-tba { margin-right: 8px; font-size: 12.5px; font-weight: 500; padding: 1px 8px; border-radius: 4px; background: var(--tba-bg); color: var(--tba); }
     .icon { font: inherit; font-size: 13px; color: var(--muted); background: none; border: 1px solid var(--line); border-radius: 6px; padding: 3px 8px; cursor: pointer; text-decoration: none; }
@@ -383,6 +384,7 @@
         rp.appendChild(dateEl('tr-when', dmy(t.deadline), t.submission_url, t._st.paper));
         rp.appendChild(el('span', 'left', leftText(t._st.paper)));
         d.appendChild(rp);
+        if (t.notification && t._st.s !== 'closed') d.appendChild(el('div', 'tr-notif', 'notificação ' + dm(t.notification)));
       } else d.appendChild(el('span', 'badge-tba', 'a definir'));
       li.appendChild(d);
       var acts = el('div', 'tr-acts');
@@ -542,7 +544,7 @@
     var title = (isAbs ? 'Resumo ' : 'Deadline ') + e.acronym + ' ' + e.year + (t ? ' · ' + t.track : '');
     var details = e.name + (t ? ' – ' + t.track : '') + '\n\nPrazo: ' + dmy(ymd || (isAbs ? src.abstract : src.deadline)) + ' 23:59 AoE' +
       (src.abstract ? '\nResumo: ' + dmy(src.abstract) : '') +
-      (!t && e.notification ? '\nNotificação: ' + dmy(e.notification) : '') + '\n\n' + ((t && t.url) || e.url);
+      (src.notification ? '\nNotificação: ' + dmy(src.notification) : '') + '\n\n' + ((t && t.url) || e.url);
     return 'https://calendar.google.com/calendar/render?action=TEMPLATE' +
       '&text=' + encodeURIComponent(title) +
       '&dates=' + utc(end - 3600000) + '/' + utc(end) +
