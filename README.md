@@ -20,7 +20,7 @@ no navegador. A única parte de servidor é um repasse no nginx que envia sugest
 - [Formato dos dados (`data/confs.json`)](#formato-dos-dados-dataconfsjson)
 - [Regras de curadoria](#regras-de-curadoria)
 - [Como adicionar ou atualizar um evento](#como-adicionar-ou-atualizar-um-evento)
-- [Conferir se os prazos mudaram](#conferir-se-os-prazos-mudaram)
+- [Conferir e atualizar os prazos](#conferir-e-atualizar-os-prazos)
 - [Sugestões de eventos via ntfy](#sugestões-de-eventos-via-ntfy)
 - [Rodar localmente](#rodar-localmente)
 - [Deploy no Railway](#deploy-no-railway)
@@ -113,6 +113,7 @@ Nada é enviado ao servidor além da sugestão de evento: favoritas e filtros fi
 ├── src/deadlines/        # Verificador de prazos em Python (não vai para a imagem Docker)
 │   ├── cli.py            # Linha de comando e relatório
 │   ├── verificador.py    # Compara cada prazo salvo com o publicado
+│   ├── propostas.py      # Decide o que pode ser gravado sem revisão
 │   ├── researchr.py      # Lê as páginas /dates do researchr
 │   ├── paginas.py        # Downloads e Chrome para páginas com JavaScript
 │   └── datas.py          # Reconhece datas em português e inglês
@@ -174,6 +175,7 @@ A única dependência externa da página são as fontes Inter e Space Grotesk do
 | `track` | Nome curto (ex.: `Industry (SEIP)`, `NIER`, `Doctoral Symposium`). |
 | `deadline` | Prazo (`AAAA-MM-DD`) ou `null` se a definir. |
 | `abstract` | Prazo do resumo, se houver. |
+| `notification` | Data de notificação aos autores, se divulgada. |
 | `url` | Página da trilha. |
 | `submission_url` | Link de submissão da trilha. |
 
@@ -287,14 +289,15 @@ download simples. Para ler o conteúdo delas, use um navegador ou o Chrome headl
 
 ---
 
-## Conferir se os prazos mudaram
+## Conferir e atualizar os prazos
 
 **Requisitos:** Python 3.10 ou mais novo, `make` e, para as páginas montadas por JavaScript (SBC, CBSoft), o Google
 Chrome ou o Chromium. Sem o Chrome, esses eventos saem como "conferir à mão".
 
 ```bash
-make verificar          # prazos dos próximos 60 dias
-make verificar-tudo     # todos os prazos futuros e os eventos "a definir"
+make atualizar          # confere tudo e grava as mudanças seguras no JSON
+make verificar          # só confere os próximos 60 dias, sem gravar
+make verificar-tudo     # só confere tudo, inclusive o que está "a definir"
 make testar             # testes, sem internet
 make lint               # análise do código com o ruff
 ```
@@ -310,11 +313,18 @@ O primeiro comando cria o ambiente virtual em `.venv` e instala o pacote com as 
 
 Sem `make`: `python3 -m venv .venv && .venv/bin/pip install -e '.[dev]'`.
 
-O verificador só lê: compara `data/confs.json` com os sites oficiais e nunca altera o JSON. O comando sai com 0 se
-está tudo certo, 1 se há algo a revisar e 2 em erro de uso. O resultado vem em grupos:
+**Rotina:** rode `make atualizar`, revise com `git diff data/confs.json`, corrija à mão o que sobrar na lista e faça o
+commit. São conferidos prazo, resumo e notificação dos eventos, ciclos e trilhas.
 
+Só é gravado sozinho o que vem da tabela `/dates/` do researchr, com a trilha identificada e uma única leitura
+possível. Rodadas múltiplas, mudanças de mais de 90 dias e todos os outros sites viram sugestão, porque ali uma data
+pode ser confundida com a de outra trilha.
+
+O comando sai com 0 se está tudo certo, 1 se há algo a revisar e 2 em erro de uso. O resultado vem em grupos:
+
+- **GRAVADO**: o que `make atualizar` escreveu no JSON.
 - **REVISAR**: a data salva não está mais no site (provável prorrogação); mostra o que o site diz agora.
-- **NOVO**: prazo publicado para um evento "a definir", ou resumo obrigatório que falta no JSON.
+- **NOVO**: prazo publicado para um evento ou trilha "a definir", ou resumo ou notificação que falta no JSON.
 - **CONFERIR À MÃO**: o site não abriu ou não tem datas legíveis.
 - **OK**: a data salva continua no site, com o trecho em que ela aparece.
 
@@ -406,7 +416,7 @@ arquivos em `/etc/nginx/templates/` na inicialização.
 ## Limitações conhecidas
 
 - **Atualização manual.** Os prazos mudam (prorrogações, novas edições, links de submissão) e hoje precisam
-  ser corrigidos à mão em `data/confs.json`; `make verificar` aponta o que mudou.
+  de uma rodada de `make atualizar`; fora do researchr, a correção em `data/confs.json` é manual.
 - **Favoritas por navegador.** Ficam no `localStorage`: não acompanham o usuário em outro navegador ou
   dispositivo e somem se os dados do site forem apagados. A chave é sigla + ano, então a edição seguinte
   começa sem estrela.
@@ -419,8 +429,8 @@ arquivos em `/etc/nginx/templates/` na inicialização.
 
 ## Próximos passos
 
-- **Atualização automática**: um GitHub Action semanal que roda o verificador e abre uma issue ou um
-  pull request quando houver algo em REVISAR ou NOVO.
+- **Atualização automática**: um GitHub Action semanal que roda `make atualizar` e abre um pull
+  request com o que mudou.
 - **Assinatura de calendário (`.ics`)**: feeds por área, comunidade ou evento, que o Google/Apple/Outlook
   atualizam sozinhos quando um prazo muda (resolve a limitação do "+ agenda").
 - **Notificações no celular**: Web Push a partir das favoritas, ou um canal no Telegram com lembretes

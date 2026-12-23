@@ -1,120 +1,138 @@
-"""Comparação entre os prazos salvos e os publicados nos sites oficiais."""
+"""Comparação entre as datas salvas e as publicadas nos sites oficiais."""
 
-import re
-from datetime import date, timedelta
+from datetime import date
+from typing import NamedTuple
 
 from .datas import datas
-from .paginas import paginas_do_site
-from .researchr import linhas_dates, norm, pagina_dates
+from .paginas import baixar, paginas_do_site
+from .propostas import CAMPOS, IGNORAR, NOTIFICACAO, RESUMO, SUBMISSAO, linhas_da_trilha, linhas_principais, propor, somar, tipo
+from .researchr import linhas_dates, pagina_dates
 
-SUBMISSAO = re.compile(r'submi|deadline|abstract|due|proposal|registration|paper|artifact|nominat', re.I)
-NAO_SUBMISSAO = re.compile(r'notif|camera|rebuttal|response|discussion|decision|bidding|review|publication|revision|early', re.I)
-RESUMO = re.compile(r'abstract|resumo|registro|registration', re.I)
+NOMES = {'deadline': 'prazo', 'abstract': 'resumo', 'notification': 'notificação'}
 
 
-def itens(e):
-    """[(rótulo, data, trilha ou None)] de tudo que tem prazo no registro."""
-    saida = []
+class Achado(NamedTuple):
+    situacao: str  # OK, REVISAR, NOVO ou MANUAL
+    mensagem: str
+    mudanca: tuple | None = None  # (registro, campo, valor), se puder ser gravada sem revisão
 
-    def add(rotulo, d, t=None):
-        if d and (rotulo, d) not in [(r, x) for r, x, _ in saida]:
-            saida.append((rotulo, d, t))
-    add('resumo', e.get('abstract'))
-    for c in e.get('cycles', []):
-        add('resumo ' + c['label'], c.get('abstract'))
-        add(c['label'], c.get('deadline'))
-    if not e.get('cycles'):
-        add(e.get('deadline_label') or 'artigo', e.get('deadline'))
-    for t in e.get('tracks', []):
-        add(t['track'] + ' (resumo)', t.get('abstract'), t)
-        add(t['track'], t.get('deadline'), t)
+
+def registros(e):
+    """[(rótulo, registro, trilha ou None)]: o evento (ou cada ciclo) e as trilhas."""
+    ciclos = [(c['label'], c, None) for c in e.get('cycles', [])]
+    return (ciclos or [('', e, None)]) + [(t['track'], t, t) for t in e.get('tracks', [])]
+
+
+def trechos(paginas, ano):
+    """[(data, contexto antes da data, url)] de todas as páginas."""
+    return [(d, t[max(0, p - 60):p + 12], u) for u, t in paginas.items() for d, p in datas(t, ano)]
+
+
+def pela_tabela(nome, r, linhas, url, ini, fim):
+    """Compara um registro com as linhas da trilha dele no researchr."""
+    mudancas, avisos = propor(r, linhas, ini)
+    saida = [Achado('REVISAR', f'{nome}: {a} | {url}') for a in avisos]
+    for campo in CAMPOS:
+        salvo, novo = r.get(campo), mudancas.get(campo)
+        if novo:
+            if salvo or novo <= fim:
+                situacao = 'REVISAR' if salvo else 'NOVO'
+                mensagem = f'{nome}: {NOMES[campo]} {salvo or "a definir"} → {novo} | {url}'
+                saida.append(Achado(situacao, mensagem, (r, campo, novo)))
+        elif salvo and ini <= salvo <= fim and not avisos:
+            rotulo = next((lin[2] for lin in linhas if lin[0] == salvo and tipo(lin[2]) == campo), '')
+            saida.append(Achado('OK', f'{nome}: {NOMES[campo]} {salvo} | {rotulo}'))
     return saida
 
 
-def resumo_faltando(pares, ini, d):
-    """Data de resumo até 21 dias antes do prazo `d`, em pares (data, contexto)."""
-    piso = max(ini, (date.fromisoformat(d) - timedelta(days=21)).isoformat())
-    return next((x for x, ctx in sorted(pares) if piso <= x < d and RESUMO.search(ctx) and not NAO_SUBMISSAO.search(ctx)), None)
+def pelo_site(nome, r, fontes, ini, fim):
+    """Confere se as datas do registro aparecem nas páginas oficiais; `fontes` vai da mais específica à mais geral."""
+    alvo = [(c, r[c]) for c in CAMPOS if r.get(c) and ini <= r[c] <= fim]
+    if not alvo:
+        return []
+    saida, paginas = [], {}
+    fontes = list(dict.fromkeys(f for f in fontes if f))
+    for fonte in fontes:
+        paginas.update(paginas_do_site([fonte]))
+        if all(any(x == d for x, _, _ in trechos(paginas, d[:4])) for _, d in alvo):
+            break
+    for campo, d in alvo:
+        achados = trechos(paginas, d[:4])
+        # Prefere o trecho cujo texto combina com o campo.
+        certos = sorted((a for a in achados if a[0] == d), key=lambda a: tipo(a[1]) != campo)
+        if certos:
+            saida.append(Achado('OK', f'{nome}: {NOMES[campo]} {d} | …{certos[0][1]}… | {certos[0][2]}'))
+        elif not achados:
+            saida.append(Achado('MANUAL', f'{nome}: {NOMES[campo]} {d}: não achei datas no site | {fontes[0]}'))
+        else:
+            perto = [f'{x} «{ctx.strip()}»' for x, ctx, _ in achados
+                     if abs((date.fromisoformat(x) - date.fromisoformat(d)).days) <= 45]
+            info = '; '.join(list(dict.fromkeys(perto))[:4]) or 'nenhuma data próxima'
+            saida.append(Achado('REVISAR', f'{nome}: {NOMES[campo]} salvo {d} não aparece no site: {info} | {fontes[0]}'))
+
+    prazo = r.get('deadline')
+    achados = trechos(paginas, (prazo or ini)[:4])
+    if ('deadline', prazo) in alvo and any(x == prazo for x, _, _ in achados):
+        pagina = next(u for x, _, u in achados if x == prazo)
+        na_pagina = sorted(a for a in achados if a[2] == pagina)
+        if not r.get('abstract'):
+            falta = next((x for x, ctx, _ in na_pagina if max(ini, somar(prazo, -21)) <= x < prazo
+                          and RESUMO.search(ctx) and not IGNORAR.search(ctx) and not NOTIFICACAO.search(ctx)), None)
+            if falta:
+                saida.append(Achado('NOVO', f'{nome}: parece ter resumo em {falta}, não registrado | {pagina}'))
+        if not r.get('notification'):
+            falta = next((x for x, ctx, _ in na_pagina if prazo < x <= somar(prazo, 200) and NOTIFICACAO.search(ctx[-45:])), None)
+            if falta:
+                saida.append(Achado('NOVO', f'{nome}: parece ter notificação em {falta}, não registrada | {pagina}'))
+    return saida
+
+
+def sem_prazo(nome, e, t, fonte, ini):
+    """Procura no site um prazo para evento ou trilha "a definir"."""
+    # De uma trilha, lê só a página dela: os links levam aos prazos das outras.
+    paginas = paginas_do_site([fonte], exige_data=False, seguir=not t)
+    # Página dividida com o evento ou com outra trilha: as datas já salvas são dos outros.
+    dividida = t and [e['url'], e.get('source'), *(x.get('url') for x in e['tracks'])].count(fonte) > 1
+    conhecidas = {r.get(c) for _, r, _ in registros(e) for c in CAMPOS} if dividida else set()
+    if not paginas:
+        return [Achado('MANUAL', f'{nome}: site não abriu | {fonte}')]
+    achadas = {}
+    for x, ctx, u in sorted(trechos(paginas, None)):
+        if x not in conhecidas and ini <= x < (e.get('start') or '9999') and SUBMISSAO.search(ctx) and not IGNORAR.search(ctx) \
+                and not NOTIFICACAO.search(ctx):
+            achadas.setdefault(x, Achado('NOVO', f'{nome}: possível prazo {x} | …{ctx}… | {u}'))
+    return list(achadas.values())[:4] or [Achado('OK', f'{nome}: continua sem prazo publicado')]
 
 
 def verificar(e, ini, fim):
-    """[(situação, mensagem)] com situação OK, REVISAR, NOVO ou MANUAL."""
-    nome = f"{e['acronym']} {e['year']}"
-    alvo = [i for i in itens(e) if ini <= i[1] <= fim]
-    vazio = not e.get('deadline') and not e.get('cycles')
-    if not alvo and not (vazio and fim == '9999'):
-        return []
-    saida = []
+    """Achados do evento para as datas entre `ini` e `fim` ('9999' inclui também o que está "a definir")."""
     dates = pagina_dates(e)
     linhas = [lin for u in dates for lin in linhas_dates(u)]
-    if vazio:
-        # A página /dates pode ser dividida com outros eventos (ex.: GPCE no SPLASH).
-        sigla = e['acronym'].lower()
-        proprias = [lin for lin in linhas if sigla in lin[3] or sigla in lin[1].lower()]
-        fut = sorted({lin[:3] for lin in proprias
-                      if lin[0] >= ini and SUBMISSAO.search(lin[2]) and not NAO_SUBMISSAO.search(lin[2])})
-        if fut:
-            saida += [('NOVO', f'{nome}: site publicou {d} | {t} | {o}') for d, t, o in fut]
-        elif not linhas:
-            fonte = e.get('source') or ''
-            # Se a fonte já é a chamada desta edição, ela basta: a página inicial pode ter prazos de outros eventos.
-            pags = paginas_do_site([fonte if str(e['year']) in fonte else e['url']], exige_data=False)
-            ev = {e.get('start'), e.get('end')}
-            ach = {}
-            for u, t in pags.items():
-                for d, p in datas(t):
-                    ctx = t[max(0, p - 70):p + 50]
-                    if ini <= d and d not in ev and d < (e.get('start') or '9999') and SUBMISSAO.search(ctx):
-                        ach.setdefault(d, f'{nome}: possível prazo {d} | …{ctx}… | {u}')
-            saida += [('NOVO', m) for _, m in sorted(ach.items())[:4]]
-            if not pags:
-                saida.append(('MANUAL', f"{nome}: site não abriu | {e['url']}"))
-        if not saida:
-            saida.append(('OK', f'{nome}: continua sem prazo publicado'))
-    pags = None
-    for rotulo, d, t in alvo:
-        url = norm(t.get('url')) if t else (norm(e.get('source')) if '/track/' in (e.get('source') or '') else '')
-        da_trilha = [lin for lin in linhas if url and lin[3] == url]
-        # Trilha com página própria, mas ausente da tabela: não vale a data de outra trilha.
-        candidatas = da_trilha if t and url else da_trilha or linhas
-        achada = sorted((lin for lin in candidatas if lin[0] == d), key=lambda lin: not SUBMISSAO.search(lin[2]))
-        sem_resumo = 'resumo' not in rotulo and not (t or e).get('abstract') and not e.get('cycles')
-        if achada:
-            saida.append(('OK', f'{nome}: {rotulo} {d} | {achada[0][1]}: {achada[0][2]}'))
-            r = resumo_faltando([(lin[0], lin[2]) for lin in linhas if lin[3] == achada[0][3]], ini, d)
-            if r and sem_resumo:
-                saida.append(('NOVO', f'{nome}: {rotulo} tem resumo em {r}, não registrado | {dates[0]}'))
-            continue
-        if da_trilha:
-            info = '; '.join(f'{lin[0]} {lin[2]}' for lin in da_trilha[:8])
-            saida.append(('REVISAR', f'{nome}: {rotulo} salvo {d}, mas o site diz: {info} | {dates[0]}'))
-            continue
-        # Fora do researchr: a data salva precisa aparecer em alguma página oficial.
-        if t:
-            p_item = paginas_do_site([t.get('url') or e.get('source')])
-        else:
-            if pags is None:
-                pags = paginas_do_site([e.get('source')])
-                if not any(x == d for p in pags.values() for x, _ in datas(p, d[:4])):
-                    pags = {**pags, **paginas_do_site([e['url']])}
-            p_item = pags
-        onde = next(((u, p, x) for u, p in p_item.items() for x, _ in datas(p, d[:4]) if x == d), None)
-        link = (t or {}).get('url') or e.get('source') or e['url']
-        if onde:
-            u, p, _ = onde
-            pos = next(q for x, q in datas(p, d[:4]) if x == d)
-            r = resumo_faltando([(x, p[max(0, q - 50):q + 12]) for x, q in datas(p, d[:4])], ini, d)
-            if r and sem_resumo:
-                saida.append(('NOVO', f'{nome}: {rotulo} parece ter resumo em {r}, não registrado | {u}'))
-            saida.append(('OK', f'{nome}: {rotulo} {d} | …{p[max(0, pos - 50):pos + 50]}… | {u}'))
-        elif not any(datas(p, d[:4]) for p in p_item.values()):
-            saida.append(('MANUAL', f'{nome}: {rotulo} {d}: não achei datas no site | {link}'))
-        else:
-            perto = []
-            for p in p_item.values():
-                for x, q in datas(p, d[:4]):
-                    if abs((date.fromisoformat(x) - date.fromisoformat(d)).days) <= 45:
-                        perto.append(f'{x} «{p[max(0, q - 45):q + 35].strip()}»')
-            info = '; '.join(list(dict.fromkeys(perto))[:4]) or 'nenhuma data próxima'
-            saida.append(('REVISAR', f'{nome}: {rotulo} salvo {d} não aparece no site: {info} | {link}'))
+    evento = f"{e['acronym']} {e['year']}"
+    # Uma tabela que não abre não pode passar por "nada mudou".
+    saida = [Achado('MANUAL', f'{evento}: tabela de datas não abriu | {u}') for u in dates if not baixar(u)]
+    principais = linhas_principais(e, linhas)
+    for rotulo, r, t in registros(e):
+        nome = f'{evento}: {rotulo}' if rotulo else evento
+        proprias = linhas_da_trilha(t, linhas) if t else principais
+        if proprias and (t or r.get('deadline')):
+            saida += pela_tabela(nome, r, proprias, dates[0], ini, fim)
+            if not r.get('deadline') and fim == '9999' and not any(tipo(x[2]) == 'deadline' and x[0] >= ini for x in proprias):
+                saida.append(Achado('OK', f'{nome}: continua sem prazo publicado'))
+        elif r.get('deadline'):
+            saida += pelo_site(nome, r, [t.get('url') or e.get('source')] if t else [e.get('source'), e['url']], ini, fim)
+        elif fim == '9999' and t:
+            saida += sem_prazo(nome, e, t, t.get('url') or e['url'], ini)
+        elif fim == '9999':
+            # A página /dates pode ser dividida com outros eventos (ex.: GPCE no SPLASH).
+            sigla = e['acronym'].lower()
+            futuras = sorted({lin[:3] for lin in linhas if (sigla in lin[3] or sigla in lin[1].lower())
+                              and lin[0] >= ini and tipo(lin[2]) == 'deadline'})
+            saida += [Achado('NOVO', f'{nome}: site publicou {d} | {trilha} | {o}') for d, trilha, o in futuras]
+            if linhas and not futuras:
+                saida.append(Achado('OK', f'{nome}: continua sem prazo publicado'))
+            elif not linhas:
+                # Se a fonte já é a chamada desta edição, ela basta: a página inicial pode ter prazos de outros eventos.
+                fonte = e.get('source') or ''
+                saida += sem_prazo(nome, e, None, fonte if str(e['year']) in fonte else e['url'], ini)
     return saida

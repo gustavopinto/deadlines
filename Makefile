@@ -3,7 +3,7 @@ VENV := .venv
 BIN := $(VENV)/bin
 
 .DEFAULT_GOAL := ajuda
-.PHONY: ajuda instalar verificar verificar-tudo testar lint site limpar
+.PHONY: ajuda instalar verificar verificar-tudo atualizar testar lint site limpar
 
 ajuda: ## Lista os comandos
 	@grep -E '^[a-z-]+:.*##' $(MAKEFILE_LIST) | awk -F ':.*## ' '{printf "  make %-16s %s\n", $$1, $$2}'
@@ -20,6 +20,9 @@ verificar: instalar ## Confere os prazos dos próximos 60 dias
 
 verificar-tudo: instalar ## Confere todos os prazos futuros e os eventos "a definir"
 	@$(BIN)/deadlines-verificar --todos $(ARGS) || [ $$? -eq 1 ]
+
+atualizar: instalar ## Grava as mudanças seguras no JSON e lista o que falta conferir
+	@$(BIN)/deadlines-verificar --atualizar $(ARGS) || [ $$? -eq 1 ]
 
 testar: instalar ## Roda os testes (sem internet)
 	$(BIN)/pytest -q

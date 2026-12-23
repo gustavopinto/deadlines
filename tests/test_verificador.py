@@ -2,7 +2,7 @@
 
 import pytest
 
-from deadlines import paginas, researchr
+from deadlines import paginas, researchr, verificador
 from deadlines.verificador import verificar
 
 SITE = 'https://exemplo.org/2027/'
@@ -17,9 +17,9 @@ def linha(quando, trilha, oque, slug):
 @pytest.fixture
 def web(monkeypatch):
     conteudo = {}
-    for modulo in (paginas, researchr):
+    for modulo in (paginas, researchr, verificador):
         monkeypatch.setattr(modulo, 'baixar', lambda url: conteudo.get(url, ''))
-    monkeypatch.setattr(paginas, 'renderizar', lambda url: '')
+    monkeypatch.setattr(paginas, 'renderizar', lambda url, **_: '')
     return conteudo
 
 
@@ -28,7 +28,7 @@ def evento(**campos):
 
 
 def situacoes(e):
-    return [s for s, _ in verificar(e, '2027-01-01', '9999')]
+    return [x.situacao for x in verificar(e, '2027-01-01', '9999')]
 
 
 def test_site_confirma_a_data(web):
@@ -38,8 +38,9 @@ def test_site_confirma_a_data(web):
 
 def test_prazo_prorrogado(web):
     web[SITE] = 'Paper submission: <s>May 11, 2027</s> May 18, 2027'
-    (situacao, mensagem), = verificar(evento(), '2027-01-01', '9999')
+    (situacao, mensagem, mudanca), = verificar(evento(), '2027-01-01', '9999')
     assert situacao == 'REVISAR' and '2027-05-18' in mensagem
+    assert mudanca is None  # fora do researchr, nunca grava sozinho
 
 
 def test_resumo_nao_registrado(web):
@@ -67,3 +68,30 @@ def test_data_de_outra_trilha_nao_confirma(web):
 
 def test_prazo_fora_da_janela_e_ignorado(web):
     assert verificar(evento(), '2027-01-01', '2027-02-01') == []
+
+
+def test_notificacao_mudou_no_site(web):
+    web[SITE] = 'Paper submission: May 11, 2027. Notification: June 28, 2027'
+    assert situacoes(evento(notification='2027-06-21')) == ['OK', 'REVISAR']
+
+
+def test_notificacao_nao_registrada(web):
+    web[SITE] = 'Paper submission: May 11, 2027. Notification: June 28, 2027'
+    assert situacoes(evento()) == ['OK', 'NOVO']
+
+
+def test_trilha_a_definir_ganha_data(web):
+    web[SITE] = 'Paper submission: May 11, 2027'
+    web[SITE + 'demos'] = 'Submission: May 18, 2027'
+    e = evento(tracks=[{'track': 'Demos', 'deadline': None, 'url': SITE + 'demos'}])
+    assert situacoes(e) == ['OK', 'NOVO']
+
+
+def test_trilha_sem_pagina_propria_ignora_datas_do_evento(web):
+    web[SITE] = 'Paper submission: May 11, 2027'
+    e = evento(tracks=[{'track': 'Demos', 'deadline': None, 'url': SITE}])
+    assert situacoes(e) == ['OK', 'OK']
+
+
+def test_tabela_fora_do_ar_nao_passa_em_silencio(web):
+    assert situacoes(evento(deadline='2026-10-01', source=DATES)) == ['MANUAL']
